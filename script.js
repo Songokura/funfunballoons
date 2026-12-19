@@ -805,14 +805,6 @@
   }
   var HASHF = { '#vypiska': 'vypiska', '#den-rozhdeniya': 'birthday', '#gender-pati': 'gender', '#hen-party': 'hen' };
   function initScroll() {
-    if (window.Lenis && FINE && !RM) {
-      lenis = new window.Lenis({ duration: 1.05, easing: function (x) { return 1 - Math.pow(1 - x, 4); }, smoothWheel: true });
-      if (gsap && window.ScrollTrigger) {
-        lenis.on('scroll', window.ScrollTrigger.update);
-        gsap.ticker.add(function (tm) { lenis.raf(tm * 1000); });
-        gsap.ticker.lagSmoothing(0);
-      } else { (function raf(tm) { lenis.raf(tm); requestAnimationFrame(raf); })(0); }
-    }
     D.addEventListener('click', function (ev) {
       var a = ev.target.closest && ev.target.closest('a[href^="#"]'); if (!a) return;
       var h = a.getAttribute('href'); if (h.length < 2) return;
@@ -827,6 +819,16 @@
     var hdr = $('#hdr');
     function onS() { if (hdr) hdr.classList.toggle('is-s', window.pageYOffset > 6); }
     window.addEventListener('scroll', onS, { passive: true }); onS();
+  }
+  function initMotion() {
+    if (window.Lenis && FINE && !RM) {
+      lenis = new window.Lenis({ duration: 1.05, easing: function (x) { return 1 - Math.pow(1 - x, 4); }, smoothWheel: true });
+      if (gsap && window.ScrollTrigger) {
+        lenis.on('scroll', window.ScrollTrigger.update);
+        gsap.ticker.add(function (tm) { lenis.raf(tm * 1000); });
+        gsap.ticker.lagSmoothing(0);
+      } else { (function raf(tm) { lenis.raf(tm); requestAnimationFrame(raf); })(0); }
+    }
     if (gsap && window.ScrollTrigger && !RM) {
       gsap.registerPlugin(window.ScrollTrigger);
       var mm = gsap.matchMedia();
@@ -834,6 +836,16 @@
         gsap.to('.hero-scene', { yPercent: -16, ease: 'none', scrollTrigger: { trigger: '.hero', start: 'top top', end: 'bottom top', scrub: true } });
       });
     }
+  }
+  /* библиотеки прокрутки нужны только на компьютере */
+  function loadMotion(cb) {
+    var need = !RM && (FINE || DESK.matches), left = 3;
+    if (!need) return cb();
+    ['ScrollTrigger', 'SplitText', 'lenis'].forEach(function (n) {
+      var s = D.createElement('script'); s.src = 'assets/vendor/' + n + '.min.js'; s.async = false;
+      s.onload = s.onerror = function () { if (!--left) cb(); };
+      D.head.appendChild(s);
+    });
   }
   /* ---------- меню ---------- */
   function closeMenu() { var m = $('#mmenu'), b = $('#burger'); if (!m || m.hidden) return; m.hidden = true; b.setAttribute('aria-expanded', 'false'); D.body.classList.remove('menu-open'); D.body.style.overflow = ''; if (lenis) lenis.start(); }
@@ -974,15 +986,17 @@
       new IntersectionObserver(function (en) { sc.el.classList.toggle('run', en[0].isIntersecting); }, { threshold: .05 }).observe(sc.el);
     }
     var h1 = $('#h1');
+    function showH1() { html.classList.remove('pre'); }
     if (h1 && gsap && window.SplitText && !RM && DESK.matches && lang === 'ru') {
       var run = function () {
+        showH1();
         try {
           h1split = new window.SplitText(h1, { type: 'words', wordsClass: 'h1w' });
           gsap.from(h1split.words, { yPercent: 70, opacity: 0, duration: .9, ease: 'power3.out', stagger: .045, onComplete: function () { if (h1split) { h1split.revert(); h1split = null; } } });
         } catch (e) {}
       };
       if (D.fonts && D.fonts.ready) D.fonts.ready.then(run); else run();
-    }
+    } else showH1();
     if (D.fonts && D.fonts.ready) D.fonts.ready.then(function () { var a = $('#box-art'); if (a) { a._sig = ''; renderBox(); } });
   }
 
@@ -997,5 +1011,5 @@
   if (q === 'kk' || q === 'kz') init = 'kk'; else if (q === 'en') init = 'en'; else if (q === 'ru') init = 'ru';
   if (!init) { try { init = localStorage.getItem('ffb-lang'); } catch (e) {} }
   if (init === 'kk' || init === 'en') setLang(init, false);
-  initHero();
+  loadMotion(function () { initMotion(); initHero(); });
 })();
