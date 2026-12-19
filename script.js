@@ -682,7 +682,7 @@
     if ((e = $('#sum-note'))) e.textContent = t(T.from ? 'js.note.from' : 'js.note.exact');
     if ((e = $('#tag-sum'))) e.textContent = m;
     if (live) live.textContent = T.n ? t('js.tag', { s: m }) : t('js.empty');
-    if ((e = $('#bar-wa'))) e.innerHTML = '<b>WhatsApp</b>' + (T.n ? '<small>' + esc(m) + '</small>' : '');
+    if ((e = $('#bar-wa'))) e.innerHTML = '<b>WhatsApp</b>' + (T.n ? ' <small>' + esc(m) + '</small>' : '');
     if ((e = $('#form-calc'))) { e.hidden = !T.n; e.textContent = T.n ? t('js.form.calc', { s: m }) : ''; }
     /* управление */
     $$('#occ .chip').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-occ') === S.occ)); });
