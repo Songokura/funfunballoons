@@ -32,7 +32,7 @@ window.SITE_EN = {
 "calc.age.dec": "Decrease age",
 "calc.age.inc": "Increase age",
 "calc.pal": "Colours",
-"js.pal.sun": "Nude and champagne",
+"js.pal.sun": "Blush and terracotta",
 "js.pal.rose": "Pink and milk white",
 "js.pal.sky": "Light blue and white",
 "js.pal.lilac": "Lilac and pastel",
