@@ -18,6 +18,8 @@ window.SITE_EN = {
 "m.ig": "Our work on Instagram",
 "hero.kicker": "ALMATY · ONLINE SHOP · 10:00-00:00",
 "hero.h1": "Helium balloons in Almaty, priced before you order",
+"hero.h1a": "Helium balloons in Almaty",
+"hero.h1b": "priced before you order",
 "hero.lead": "Choose the occasion, age and colours to see the contents and the total at once. A latex balloon is 900 ₸, sets are from 12 000 ₸, same-day assembly.",
 "hero.scene": "A bunch of helium balloons with a tag showing the calculated total",
 "calc.occ": "Occasion",

@@ -48,6 +48,7 @@
       var v = tr(el.getAttribute('data-i18n'), el._ru);
       if (el.textContent !== v) el.textContent = v;
     });
+    if (typeof fitH1 === 'function') setTimeout(fitH1, 0);
     $$('[data-i18n-attr]').forEach(function (el) {
       el._ruA = el._ruA || {};
       el.getAttribute('data-i18n-attr').split(';').forEach(function (p) {
@@ -981,6 +982,18 @@
     var o = new IntersectionObserver(function (en) { en.forEach(function (x) { if (x.isIntersecting) { draw(x.target); o.unobserve(x.target); } }); }, { rootMargin: '600px 0px' });
     arts.forEach(function (a) { o.observe(a); });
   }
+  /* заголовок на ПК - одной строкой во всю ширину колонки */
+  function fitH1() {
+    var h = $('#h1'); if (!h) return;
+    h.style.fontSize = '';
+    if (window.innerWidth < 1180) { h.classList.remove('h1-one'); return; }
+    h.classList.add('h1-one');
+    var fs = parseFloat(getComputedStyle(h).fontSize), w = h.parentElement.clientWidth, sw = h.getBoundingClientRect().width;
+    if (!sw || !w) return;
+    var nf = Math.min(fs * w / sw * .985, window.innerHeight * .074, 104);
+    h.style.fontSize = Math.max(nf, 28).toFixed(1) + 'px';
+  }
+  (function () { var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(fitH1, 120); }); if (D.fonts && D.fonts.ready) D.fonts.ready.then(fitH1); window.addEventListener('load', fitH1); })();
   function initHero() {
     if (sc.el && 'IntersectionObserver' in window && !RM) {
       new IntersectionObserver(function (en) { sc.el.classList.toggle('run', en[0].isIntersecting); }, { threshold: .05 }).observe(sc.el);
@@ -991,8 +1004,10 @@
       var run = function () {
         showH1();
         try {
-          h1split = new window.SplitText(h1, { type: 'words', wordsClass: 'h1w' });
+          fitH1();
+          h1split = new window.SplitText($('.h1-a', h1), { type: 'words', wordsClass: 'h1w' });
           gsap.from(h1split.words, { yPercent: 70, opacity: 0, duration: .9, ease: 'power3.out', stagger: .045, onComplete: function () { if (h1split) { h1split.revert(); h1split = null; } } });
+          gsap.from($('.h1-tag', h1), { opacity: 0, y: -26, rotation: -16, duration: 1.3, delay: .45, ease: 'elastic.out(1,.45)', clearProps: 'all' });
         } catch (e) {}
       };
       if (D.fonts && D.fonts.ready) D.fonts.ready.then(run); else run();
