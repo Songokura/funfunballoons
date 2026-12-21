@@ -943,7 +943,7 @@
         var c = b.closest('.card'), pr = parsePreset(c.getAttribute('data-preset')), pl = c.getAttribute('data-pal');
         S.occ = c.getAttribute('data-occ'); if (+c.getAttribute('data-setage')) S.age = +c.getAttribute('data-setage');
         if (pl && PALS[pl] && pl !== 'gender') S.pal = pl;
-        S.items = pr; S.custom = true; refresh(); return goTo('#raschet');
+        S.items = pr; S.custom = true; refresh(); return goTo(window.innerWidth < 1180 ? '.hero-scene' : '#raschet');
       }
       if ((b = e.closest('#f-occ .chip'))) return setFilter(b.getAttribute('data-f'), 0);
       if ((b = e.closest('#f-age .chip'))) return setFilter(CAT.occ, +b.getAttribute('data-a'));
