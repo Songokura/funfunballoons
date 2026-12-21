@@ -785,3 +785,44 @@ p,.lead,.card-comp,.term p,.step-i p{text-wrap:pretty}
 }
 @media (min-width:960px){.formcard-side .formcard-art{width:100%;max-width:300px}}
 .formcard-side .formcard-art{order:0}
+/* коробка компактнее, центр последнего ряда, условия карточками (21.12.2026) */
+@media (min-width:960px){.sec-box .split{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}.sec-box .box-art{max-width:340px}}
+.sec-box .bsizes{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sec-box .bsize{grid-template-columns:minmax(0,1fr);justify-items:center;text-align:center;gap:6px;padding:10px 8px 12px;border-radius:16px;position:relative}
+.sec-box .bsize input{position:absolute;opacity:0;pointer-events:none}
+.sec-box .bsize:has(input:focus-visible){outline:2px solid var(--ink);outline-offset:2px}
+.sec-box .bsize img{width:52px;height:62px}
+.sec-box .bsize-t b{font-size:15px;white-space:nowrap}
+.sec-box .bsize-t small{display:none}
+.box-desc{font-size:14px;color:var(--ink2);margin:2px 0 14px;min-height:2.7em}
+.sec-box .box-price{margin-top:4px}
+.grid-cat,.grid-hits{--g:clamp(10px,1.6vw,22px);--n:2;display:flex;flex-wrap:wrap;justify-content:center;gap:var(--g)}
+.grid-cat>*,.grid-hits>*{flex:0 0 calc((100% - (var(--n) - 1)*var(--g))/var(--n));max-width:calc((100% - (var(--n) - 1)*var(--g))/var(--n))}
+@media (min-width:760px){.grid-cat{--n:3}}
+@media (min-width:1000px){.grid-hits{--n:3}}
+@media (min-width:1180px){.grid-cat{--n:4}}
+.terms{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(10px,1.4vw,18px);--n:1}
+.terms>.term{flex:0 0 calc((100% - (var(--n) - 1)*clamp(10px,1.4vw,18px))/var(--n));grid-column:auto!important}
+@media (min-width:640px){.terms{--n:2}}
+@media (min-width:1180px){.terms{--n:4}}
+.term{border-top:0;background:var(--card);border-radius:var(--r);padding:clamp(16px,1.6vw,22px);display:grid;grid-template-columns:44px minmax(0,1fr);column-gap:14px;align-content:start;box-shadow:0 14px 30px -26px rgba(30,27,24,.5)}
+.term-ic{grid-row:1/3;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--ye);color:var(--ink);transform:rotate(-4deg)}
+.term:nth-child(3n+2) .term-ic{background:var(--or);color:#fff;transform:rotate(3deg)}
+.term:nth-child(3n) .term-ic{background:#FFD8C2;transform:rotate(-2deg)}
+.term h3{align-self:center;font-size:18px}
+.term p{margin-top:4px;font-size:14.5px}
+/* отзывы: шапка с аватаром, звёзды, фото внутри карточки (21.12.2026) */
+.rail-rev{align-items:stretch}
+.rev{padding:0;gap:0;overflow:hidden;width:min(400px,80vw);box-shadow:0 14px 30px -26px rgba(30,27,24,.5)}
+.rev-img{width:100%;height:clamp(170px,15vw,210px);object-fit:cover;display:block}
+.rev-h{display:grid;grid-template-columns:42px minmax(0,1fr);column-gap:12px;align-items:center;padding:20px 22px 0}
+.rev-av{grid-row:1/3;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:700 17px/1 var(--ft);background:var(--ye);color:var(--ink)}
+.rev:nth-child(3n+2) .rev-av{background:var(--or);color:#fff}
+.rev:nth-child(3n) .rev-av{background:#FFD8C2}
+.rev-h .rev-a{margin:0;padding:0;border:0;font:700 14.5px/1.25 var(--ft);color:var(--ink)}
+.rev-st{color:var(--or);font-size:14px;letter-spacing:2px;line-height:1}
+.rev blockquote{padding:14px 22px 22px;font-size:15.5px;line-height:1.55;position:relative}
+.rev:not(.rev-p) blockquote::before{content:"“";display:block;font:700 54px/.6 var(--fd,var(--ft));color:var(--ye);margin:10px 0 2px}
+.rev-more{margin-top:clamp(20px,2.4vw,32px);display:flex;justify-content:center}
+.sec-box .bsize-t b{font-size:16px}.bsize-pr{display:block;font-size:13.5px;color:var(--ink2);white-space:nowrap}
+@media (max-width:959px){#box-cta{width:100%;font-size:15px;line-height:1.25}}

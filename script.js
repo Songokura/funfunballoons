@@ -815,7 +815,7 @@
         if (pt) pt.textContent = money(p, f);
         if (a) a.href = waUrl(p ? t('js.wa.card', { n: n, p: money(p, f) }) : t('js.wa.ask', { n: n }));
       });
-      $$('.bsize').forEach(function (l) { var v = $('input', l).value, b = $('b', l); b.textContent = v + 'x' + v + ' - ' + money(ITEMS['box_' + v].price); });
+      $$('.bsize').forEach(function (l) { var v = $('input', l).value, b = $('b', l); b.textContent = v + 'x' + v; if ((b = $('.bsize-pr', l))) b.textContent = money(ITEMS['box_' + v].price); });
       catApply();
     }
     renderBox(); renderCeil(langChanged);
@@ -833,6 +833,7 @@
     if (art._sig !== sig) { art._sig = sig; art.innerHTML = staticSVG(o, { occ: 'box', pal: S.pal, text: txt, L: 84, noTag: true }); }
     art.setAttribute('aria-label', t('js.box.alt', { z: z, t: txt }));
     if ((e = $('#box-count'))) e.textContent = t('js.box.count', { n: S.text.length });
+    if ((e = $('#box-desc'))) { var sm = $('input[name="boxsize"][value="' + S.box + '"]'); sm = sm && sm.closest('.bsize').querySelector('small'); e.textContent = sm ? sm.textContent : ''; }
     if ((e = $('#box-price'))) e.textContent = t('js.box.price', { z: z, p: p });
     if ((e = $('#box-cta'))) e.href = waUrl(t('js.wa.box', { z: z, p: p }) + (S.text ? ' ' + t('js.wa.text', { t: S.text }) + '.' : ''));
   }
