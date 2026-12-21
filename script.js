@@ -2,7 +2,7 @@
   'use strict';
   var D = document, html = D.documentElement;
   html.classList.add('js');
-  var RU = /* RU:START */{"meta.title": "Гелиевые шары в Алматы - сеты с ценой | Fun Fun Balloons", "meta.desc": "Гелиевые шары в Алматы: сеты на выписку, день рождения, гендер пати и hen party, коробка-сюрприз. Состав и цена на сайте, сборка день в день, гарантия 3 дня.", "js.occ.vypiska": "Выписка", "js.occ.birthday": "День рождения", "js.occ.gender": "Гендер пати", "js.occ.hen": "Hen party", "js.occ.box": "Коробка-сюрприз", "js.pal.sun": "Оранжевый и жёлтый", "js.pal.rose": "Розовый и молочный", "js.pal.sky": "Голубой и белый", "js.pal.lilac": "Сиреневый и пастель", "js.pal.noir": "Чёрный и хром", "js.pal.gender": "Голубые и розовые шары", "js.row.dec": "Убрать один: {n}", "js.row.inc": "Добавить один: {n}", "js.sum.exact": "{s} ₸", "js.sum.from": "от {s} ₸", "js.note.from": "Цена цифры, фигуры и большого шара зависит от размера и оформления. Итог менеджер подтвердит до оплаты.", "js.note.exact": "Сумма по прайсу без доставки.", "js.tag": "Сумма расчёта: {s}", "js.empty": "Добавьте шары, чтобы увидеть сумму.", "js.item.latex": "Латекс", "js.item.chrome": "Хром", "js.item.double": "Дабл-стафф", "js.item.confetti": "С конфетти", "js.item.pompon": "С помпончиками", "js.item.foil": "Фольга", "js.item.ceil_organza": "Шар под потолок, лента органза", "js.item.ceil_wavy": "Шар под потолок, волнистая лента", "js.item.ceil_chiffon": "Шар под потолок, шифоновая лента", "js.item.ceil_satin": "Шар под потолок, атласная лента", "js.item.ceil_shaped": "Шар под потолок, фигурная лента", "js.item.ceil_float": "Парящие шары", "js.item.bubble": "Bubble", "js.item.bubble_fill": "Bubble с любым наполнением", "js.item.giant_latex": "Гигант шар (латекс)", "js.item.giant_glass": "Стеклянный гигант", "js.item.bubble_balloons": "Bubble с шарами", "js.item.bubble_bows": "Bubble с бантиками", "js.item.figure": "Фигура", "js.item.digit": "Цифра", "js.item.figure_floor": "Фигура напольная", "js.item.figure_giant": "Фигура гигант", "js.item.gender": "Gender party", "js.item.hen": "Hen party", "js.item.figure_3photo": "Фигура с 3 фото", "js.item.figure_photo": "Фигура с фото", "js.item.giant_photo": "Гигант шар с фото", "js.item.bubble_photo": "Bubble с фото и наполнением", "js.item.std_figure_photo": "Стандартная фигура с фото", "js.item.ceil_photo": "Шар под потолок с фото", "js.item.box_40": "Коробка-сюрприз 40x40", "js.item.box_60": "Коробка-сюрприз 60x60", "js.item.box_70": "Коробка-сюрприз 70x70", "js.item.garland": "Гирлянда из фотографий", "js.wa.hello": "Здравствуйте! Хочу заказать шары.", "js.wa.occ": "Повод: {o}", "js.wa.age": ", возраст: {a}", "js.wa.colors": "Цвета: {p}", "js.wa.list": "Состав:", "js.wa.total": "Сумма по прайсу: {s}", "js.wa.text": "Надпись: {t}", "js.wa.date": "Дата праздника: {d}", "js.wa.card": "Здравствуйте! Хочу заказать: {n} - {p}.", "js.wa.ask": "Здравствуйте! Подскажите цену: {n}.", "js.wa.box": "Здравствуйте! Хочу заказать коробку-сюрприз {z} - {p}.", "js.wa.ceil": "Здравствуйте! Хочу заказать шары под потолок: {v}, {q} шт - {s}.", "js.wa.form": "Здравствуйте! Заявка с сайта.", "js.wa.name": "Имя: {v}", "js.wa.phone": "Телефон: {v}", "js.wa.calc": "Расчёт: {l}, сумма по прайсу {s}", "js.cat.count": "Показано: {n}", "js.cat.h.vypiska": "Шары на выписку", "js.cat.p.vypiska": "Оформляем выписку день в день: шары под потолок, фигуры, большой шар с надписью.", "js.cat.h.birthday": "Шары на день рождения", "js.cat.h.gender": "Шары на гендер пати", "js.cat.h.hen": "Шары на hen party", "js.cat.h.box": "Коробка-сюрприз", "js.box.count": "{n} из 40", "js.box.price": "Коробка {z} - {p}", "js.box.alt": "Коробка-сюрприз {z} с надписью «{t}»", "js.rib.organza": "Органза", "js.rib.wavy": "Волнистая", "js.rib.chiffon": "Шифоновая", "js.rib.satin": "Атласная", "js.rib.shaped": "Фигурная", "js.rib.float": "Парящие шары", "js.ceil.sum": "{q} x {p} = {s}", "js.ceil.alt": "Шары под потолком, лента: {v}", "js.incalc": "В расчёте: {q}", "js.price.add": "Добавить в расчёт: {n}", "js.garland.opt": "{n} фото - {s}", "js.form.calc": "К заявке приложим ваш расчёт: {s}.", "js.err.name": "Укажите имя.", "js.err.phone": "Укажите номер телефона.", "js.err.phone2": "Проверьте номер: нужно 11 цифр, например +7 747 234 85 80.", "js.err.date": "Выберите дату праздника.", "js.err.date2": "Эта дата уже прошла. Выберите сегодняшнюю или более позднюю.", "js.err.occ": "Выберите повод.", "pick.add": "Добавить: {n}", "kit.n": "Позиций: {n}", "kit.empty": "Добавьте позиции из прайса справа.", "kit.rm": "Убрать: {n}", "js.ceil.cap": "{v} · {q} шт", "form.edit": "Изменить расчёт"}/* RU:END */;
+  var RU = /* RU:START */{"meta.title": "Гелиевые шары в Алматы - сеты с ценой | Fun Fun Balloons", "meta.desc": "Гелиевые шары в Алматы: сеты на выписку, день рождения, гендер пати и hen party, коробка-сюрприз. Состав и цена на сайте, сборка день в день, гарантия 3 дня.", "js.occ.vypiska": "Выписка", "js.occ.birthday": "День рождения", "js.occ.gender": "Гендер пати", "js.occ.hen": "Hen party", "js.occ.box": "Коробка-сюрприз", "js.pal.sun": "Нюд и шампань", "js.pal.rose": "Розовый и молочный", "js.pal.sky": "Голубой и белый", "js.pal.lilac": "Сиреневый и пастель", "js.pal.noir": "Чёрный и хром", "js.pal.gender": "Голубые и розовые шары", "js.row.dec": "Убрать один: {n}", "js.row.inc": "Добавить один: {n}", "js.sum.exact": "{s} ₸", "js.sum.from": "от {s} ₸", "js.note.from": "Цена цифры, фигуры и большого шара зависит от размера и оформления. Итог менеджер подтвердит до оплаты.", "js.note.exact": "Сумма по прайсу без доставки.", "js.tag": "Сумма расчёта: {s}", "js.empty": "Добавьте шары, чтобы увидеть сумму.", "js.item.latex": "Латекс", "js.item.chrome": "Хром", "js.item.double": "Дабл-стафф", "js.item.confetti": "С конфетти", "js.item.pompon": "С помпончиками", "js.item.foil": "Фольга", "js.item.ceil_organza": "Шар под потолок, лента органза", "js.item.ceil_wavy": "Шар под потолок, волнистая лента", "js.item.ceil_chiffon": "Шар под потолок, шифоновая лента", "js.item.ceil_satin": "Шар под потолок, атласная лента", "js.item.ceil_shaped": "Шар под потолок, фигурная лента", "js.item.ceil_float": "Парящие шары", "js.item.bubble": "Bubble", "js.item.bubble_fill": "Bubble с любым наполнением", "js.item.giant_latex": "Гигант шар (латекс)", "js.item.giant_glass": "Стеклянный гигант", "js.item.bubble_balloons": "Bubble с шарами", "js.item.bubble_bows": "Bubble с бантиками", "js.item.figure": "Фигура", "js.item.digit": "Цифра", "js.item.figure_floor": "Фигура напольная", "js.item.figure_giant": "Фигура гигант", "js.item.gender": "Gender party", "js.item.hen": "Hen party", "js.item.figure_3photo": "Фигура с 3 фото", "js.item.figure_photo": "Фигура с фото", "js.item.giant_photo": "Гигант шар с фото", "js.item.bubble_photo": "Bubble с фото и наполнением", "js.item.std_figure_photo": "Стандартная фигура с фото", "js.item.ceil_photo": "Шар под потолок с фото", "js.item.box_40": "Коробка-сюрприз 40x40", "js.item.box_60": "Коробка-сюрприз 60x60", "js.item.box_70": "Коробка-сюрприз 70x70", "js.item.garland": "Гирлянда из фотографий", "js.wa.hello": "Здравствуйте! Хочу заказать шары.", "js.wa.occ": "Повод: {o}", "js.wa.age": ", возраст: {a}", "js.wa.colors": "Цвета: {p}", "js.wa.list": "Состав:", "js.wa.total": "Сумма по прайсу: {s}", "js.wa.text": "Надпись: {t}", "js.wa.date": "Дата праздника: {d}", "js.wa.card": "Здравствуйте! Хочу заказать: {n} - {p}.", "js.wa.ask": "Здравствуйте! Подскажите цену: {n}.", "js.wa.box": "Здравствуйте! Хочу заказать коробку-сюрприз {z} - {p}.", "js.wa.ceil": "Здравствуйте! Хочу заказать шары под потолок: {v}, {q} шт - {s}.", "js.wa.form": "Здравствуйте! Заявка с сайта.", "js.wa.name": "Имя: {v}", "js.wa.phone": "Телефон: {v}", "js.wa.calc": "Расчёт: {l}, сумма по прайсу {s}", "js.cat.count": "Показано: {n}", "js.cat.h.vypiska": "Шары на выписку", "js.cat.p.vypiska": "Оформляем выписку день в день: шары под потолок, фигуры, большой шар с надписью.", "js.cat.h.birthday": "Шары на день рождения", "js.cat.h.gender": "Шары на гендер пати", "js.cat.h.hen": "Шары на hen party", "js.cat.h.box": "Коробка-сюрприз", "js.box.count": "{n} из 40", "js.box.price": "Коробка {z} - {p}", "js.box.alt": "Коробка-сюрприз {z} с надписью «{t}»", "js.rib.organza": "Органза", "js.rib.wavy": "Волнистая", "js.rib.chiffon": "Шифоновая", "js.rib.satin": "Атласная", "js.rib.shaped": "Фигурная", "js.rib.float": "Парящие шары", "js.ceil.sum": "{q} x {p} = {s}", "js.ceil.alt": "Шары под потолком, лента: {v}", "js.incalc": "В расчёте: {q}", "js.price.add": "Добавить в расчёт: {n}", "js.garland.opt": "{n} фото - {s}", "js.form.calc": "К заявке приложим ваш расчёт: {s}.", "js.err.name": "Укажите имя.", "js.err.phone": "Укажите номер телефона.", "js.err.phone2": "Проверьте номер: нужно 11 цифр, например +7 747 234 85 80.", "js.err.date": "Выберите дату праздника.", "js.err.date2": "Эта дата уже прошла. Выберите сегодняшнюю или более позднюю.", "js.err.occ": "Выберите повод.", "pick.add": "Добавить: {n}", "kit.n": "Позиций: {n}", "kit.empty": "Добавьте позиции из прайса справа.", "kit.rm": "Убрать: {n}", "js.ceil.cap": "{v} · {q} шт", "form.edit": "Изменить расчёт", "price.close": "Свернуть прайс", "price.open": "Открыть весь прайс"}/* RU:END */;
   var WA = 'https://wa.me/77472348580';
   var NB = '\u00A0';
   var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -62,6 +62,7 @@
     var md = $('meta[name="description"]'); if (md) md.setAttribute('content', t('meta.desc'));
     $$('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
     refresh(true);
+    priceTg();
   }
 
   /* ---------- числа и деньги ---------- */
@@ -121,14 +122,14 @@
   function rgb(c) { c = c.replace('#', ''); if (c.length === 3) c = c[0] + c[0] + c[1] + c[1] + c[2] + c[2]; return [parseInt(c.substr(0, 2), 16), parseInt(c.substr(2, 2), 16), parseInt(c.substr(4, 2), 16)]; }
   function mix(a, b, k) { var x = rgb(a), y = rgb(b); return '#' + [0, 1, 2].map(function (i) { var v = Math.round(x[i] + (y[i] - x[i]) * k); return (v < 16 ? '0' : '') + v.toString(16); }).join(''); }
   function lum(c) { var x = rgb(c); return (x[0] * .299 + x[1] * .587 + x[2] * .114) / 255; }
-  var INK = '#1E1B18';
+  var INK = '#2B2521', LINE = 'rgba(43,37,33,.42)';
   var PALS = {
-    sun: { latex: ['#F47A1F', '#F8D548', '#FFA63D', '#FCEBC2', '#F25C3B'], metal: ['gold'], digit: '#FF9536', glass: '#FFE7A8', fig: ['#F8D548', '#F47A1F'], rib: '#F47A1F' },
-    rose: { latex: ['#F78FB3', '#FBD9E3', '#FFF6EE', '#F4A9C4', '#E9668F'], metal: ['rose'], digit: '#EE9FB0', glass: '#FFD3E0', fig: ['#F78FB3', '#FBD9E3'], rib: '#E9668F' },
-    sky: { latex: ['#5DBBF5', '#CFEAFB', '#FFFFFF', '#8FD0F8', '#2F8FD8'], metal: ['silver'], digit: '#4FA8EE', glass: '#CFEAFB', fig: ['#8FD0F8', '#FFFFFF'], rib: '#2F8FD8' },
-    lilac: { latex: ['#C0A8F0', '#F8C4DA', '#BDE8C9', '#BFE9F0', '#F8E9A0'], metal: ['silver'], digit: '#B79BEA', glass: '#E4D8FB', fig: ['#F8C4DA', '#C0A8F0'], rib: '#9F82DC' },
+    sun: { latex: ['#D8BCA6', '#F3E9DF', '#B9927C', '#E8CFC6', '#FBF7F2'], metal: ['gold'], digit: '#D9B98C', glass: '#F4EAE0', fig: ['#E8CFC6', '#D8BCA6'], rib: '#B9927C' },
+    rose: { latex: ['#E5B3B8', '#F4DDDD', '#FBF5F1', '#D99AA3', '#C27A86'], metal: ['rose'], digit: '#E0A9B0', glass: '#F6E1E2', fig: ['#E5B3B8', '#F4DDDD'], rib: '#C27A86' },
+    sky: { latex: ['#9DB8CC', '#DCE7EE', '#FFFFFF', '#B9CCD9', '#6E8FA8'], metal: ['silver'], digit: '#8FAEC4', glass: '#DCE7EE', fig: ['#B9CCD9', '#FFFFFF'], rib: '#6E8FA8' },
+    lilac: { latex: ['#C3B5D6', '#E9D3DC', '#CFDCCB', '#D3E1E3', '#EFE4C4'], metal: ['silver'], digit: '#B6A6CC', glass: '#E6DEEE', fig: ['#E9D3DC', '#C3B5D6'], rib: '#9D8BB5' },
     noir: { latex: ['#2B2826', '#F4EEE4', '#8E8A86', '#45403C', '#D9B56A'], metal: ['gold', 'silver'], digit: '#D4A843', glass: '#E9DFCB', fig: ['#D9B56A', '#45403C'], rib: '#1E1B18' },
-    gender: { latex: ['#6BBEF6', '#F78FB3'], metal: ['silver'], digit: '#C0A8F0', glass: '#FFF1DC', fig: ['#6BBEF6', '#F78FB3'], rib: '#8E8A86' }
+    gender: { latex: ['#9DB8CC', '#E5B3B8'], metal: ['silver'], digit: '#C3B5D6', glass: '#F4EAE0', fig: ['#9DB8CC', '#E5B3B8'], rib: '#8E8A86' }
   };
   var METAL = {
     gold: ['#FFF7D6', '#F2C95E', '#A9761B', '#F7DF9B', '#C79A34'],
@@ -195,8 +196,8 @@
       if (type === 'double') extra = '<path d="' + sp(BODY, r * .8) + '" fill="' + mix(c, '#3a1a0c', .16) + '" fill-opacity=".32" transform="translate(0 ' + (-r * .04).toFixed(1) + ')"/>';
     }
     return {
-      h: '<path d="' + sp(KNOT, r) + '" fill="' + kc + '" stroke="' + INK + '" stroke-width="1.8" stroke-linejoin="round"/>' +
-        '<path d="' + sp(BODY, r) + '" fill="' + fill + '" stroke="' + INK + '" stroke-width="2.2" stroke-linejoin="round"/>' + extra + shine(r, type === 'chrome' ? .5 : .3),
+      h: '<path d="' + sp(KNOT, r) + '" fill="' + kc + '" stroke="' + LINE + '" stroke-width="1.4" stroke-linejoin="round"/>' +
+        '<path d="' + sp(BODY, r) + '" fill="' + fill + '" stroke="' + LINE + '" stroke-width="1.6" stroke-linejoin="round"/>' + extra + shine(r, type === 'chrome' ? .5 : .3),
       ax: 0, ay: 1.4 * r, e: [-r, -1.2 * r, r, 1.43 * r]
     };
   }
@@ -233,7 +234,7 @@
   }
   function photoFrame(w, x, y) {
     return '<g transform="translate(' + x.toFixed(1) + ' ' + y.toFixed(1) + ') rotate(-5)"><rect x="' + (-w).toFixed(1) + '" y="' + (-w * 1.15).toFixed(1) + '" width="' + (2 * w).toFixed(1) + '" height="' + (2.4 * w).toFixed(1) + '" rx="3" fill="#fff" stroke="' + INK + '" stroke-width="1.6"/>' +
-      '<rect x="' + (-w * .8).toFixed(1) + '" y="' + (-w * .95).toFixed(1) + '" width="' + (1.6 * w).toFixed(1) + '" height="' + (1.6 * w).toFixed(1) + '" fill="#F8D548"/>' +
+      '<rect x="' + (-w * .8).toFixed(1) + '" y="' + (-w * .95).toFixed(1) + '" width="' + (1.6 * w).toFixed(1) + '" height="' + (1.6 * w).toFixed(1) + '" fill="#E6D3C3"/>' +
       '<circle cx="0" cy="' + (-w * .35).toFixed(1) + '" r="' + (w * .3).toFixed(1) + '" fill="' + INK + '"/><path d="M' + (-w * .6).toFixed(1) + ' ' + (w * .65).toFixed(1) + 'Q0 ' + (-w * .25).toFixed(1) + ' ' + (w * .6).toFixed(1) + ' ' + (w * .65).toFixed(1) + 'Z" fill="' + INK + '"/></g>';
   }
   function bear(s) {
@@ -333,7 +334,7 @@
       '<rect x="' + x0.toFixed(1) + '" y="0" width="' + w.toFixed(1) + '" height="' + hh.toFixed(1) + '" rx="4" fill="#FFFBF3" stroke="' + INK + '" stroke-width="2.4" stroke-linejoin="round"/>' +
       '<path d="M' + (-x0 - w * .03 - 1).toFixed(1) + ' 3L' + (-x0 - w * .03 - 1).toFixed(1) + ' ' + (hh - 3).toFixed(1) + '" stroke="' + INK + '" stroke-opacity=".09" stroke-width="' + (w * .06).toFixed(1) + '"/>';
     [[-.36, .16, 0], [.34, .2, 1], [-.38, .8, 1], [.37, .78, 0], [0, .9, 0]].forEach(function (d) {
-      s += '<path d="' + sp(HEART, w * .035) + '" transform="translate(' + (d[0] * w).toFixed(1) + ' ' + (d[1] * hh).toFixed(1) + ')" fill="' + (d[2] ? '#F8D548' : '#F47A1F') + '"/>';
+      s += '<path d="' + sp(HEART, w * .035) + '" transform="translate(' + (d[0] * w).toFixed(1) + ' ' + (d[1] * hh).toFixed(1) + ')" fill="' + (d[2] ? '#D8BCA6' : '#C9A08C') + '"/>';
     });
     ty = hh * .5 - (L.length - 1) * fs * .59 + fs * .34;
     for (i = 0; i < L.length; i++) s += '<text x="0" y="' + (ty + i * fs * 1.18).toFixed(1) + '" font-family="Montserrat,sans-serif" font-weight="600" font-size="' + fs.toFixed(1) + '" text-anchor="middle" fill="' + INK + '">' + esc(L[i]) + '</text>';
@@ -510,7 +511,7 @@
     sc.L = [];
     var bg = D.createElementNS(NS, 'svg');
     bg.setAttribute('viewBox', '0 0 ' + sc.W + ' ' + sc.H); bg.setAttribute('aria-hidden', 'true'); bg.setAttribute('class', 'sc-bg');
-    bg.innerHTML = '<circle class="sc-disc" cx="' + sc.W / 2 + '" cy="' + (sc.mob ? sc.H * .5 : sc.H * .42) + '" r="' + (sc.mob ? 232 : 310) + '" fill="#F8D548"/><ellipse class="sc-sh" cx="' + sc.W / 2 + '" cy="' + (sc.H - 14) + '" rx="150" ry="9" fill="#1E1B18" fill-opacity=".09"/>';
+    bg.innerHTML = '<circle class="sc-disc" cx="' + sc.W / 2 + '" cy="' + (sc.mob ? sc.H * .5 : sc.H * .42) + '" r="' + (sc.mob ? 232 : 310) + '" fill="#EADCCD"/><ellipse class="sc-sh" cx="' + sc.W / 2 + '" cy="' + (sc.H - 14) + '" rx="150" ry="9" fill="#1E1B18" fill-opacity=".09"/>';
     sc.el.insertBefore(bg, tag); sc.bg = bg;
     [0, 3, 1, 2].forEach(function (li) {
       s = D.createElementNS(NS, 'svg');
@@ -824,6 +825,16 @@
     artTimer = setTimeout(function () { var fa = $('#form-art'); if (fa) fa.innerHTML = T.n ? staticSVG(S.items, { occ: S.occ, pal: S.pal, age: S.age, text: S.text || boxPh(), L: 110, noTag: true }) : ''; }, 260);
   }
 
+  /* ---------- прайс под кнопкой ---------- */
+  function priceTg(o) {
+    var b = $('#price-tg'), f = $('#price'); if (!b || !f) return;
+    if (o == null) o = b.getAttribute('aria-expanded') === 'true';
+    b.setAttribute('aria-expanded', String(o)); f.classList.toggle('open', o); $('span', b).textContent = t(o ? 'price.close' : 'price.open');
+  }
+  (function () {
+    var b = $('#price-tg'); if (!b) return; priceTg(false);
+    b.addEventListener('click', function () { var o = b.getAttribute('aria-expanded') !== 'true'; priceTg(o); if (!o) goTo('#prays'); });
+  })();
   /* ---------- коробка ---------- */
   function syncBoxRadio() { $$('input[name="boxsize"]').forEach(function (r) { r.checked = +r.value === S.box; }); }
   function renderBox() {
