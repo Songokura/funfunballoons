@@ -626,6 +626,12 @@ p,.lead,.card-comp,.term p,.step-i p{text-wrap:pretty}
   .hero .chip{min-height:34px;padding:5px 12px;font-size:13.5px}
 }
 @media (max-width:400px){.hero .chips{gap:5px}.hero .chip{padding-inline:10px}}
-@media (max-width:400px) and (max-height:760px){html[lang="kk"] .hero-head .kicker{display:none}html[lang="kk"] .hero .lead{font-size:14px;line-height:1.4}html[lang="kk"] .hero .chip{min-height:32px;padding:4px 9px;font-size:13px}}
+@media (max-width:400px) and (max-height:760px){html[lang="kk"] .hero .lead{font-size:14px;line-height:1.4}html[lang="kk"] .hero .chip{min-height:32px;padding:4px 9px;font-size:13px}}
 @media (max-width:1179px){.hero-scene{padding-bottom:12px}}
 @media (max-width:1179px) and (max-height:760px){.hero-scene{padding-bottom:22px}}
+/* телефон: текст и кнопки над сценой - исключение для этого проекта по решению владельца 21.12.2026 */
+@media (max-width:1179px){
+  .hero-grid{grid-template-areas:"text" "cta" "scene" "occ" "ctl" "rec"}
+  .hero-text{margin-top:8px}
+  .hero-scene{margin-top:10px}
+}
