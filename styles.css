@@ -699,3 +699,52 @@ p,.lead,.card-comp,.term p,.step-i p{text-wrap:pretty}
 @keyframes sheetin{from{transform:translateY(40px);opacity:.4}}
 @media (prefers-reduced-motion:reduce){.pick{animation:none}.crow.flash{animation:none}}
 .pick:focus{outline:none}
+/* окно-конструктор: ПК - мини-меню в «Составе», телефон - отдельный экран (21.12.2026) */
+.kit{border:0;padding:0;margin:0;background:var(--card);color:var(--ink);flex-direction:column;overflow:hidden}
+.kit[open]{display:flex}
+.kit::backdrop{background:rgba(30,27,24,.45)}
+.kit-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line);flex:0 0 auto}
+.kit-k{font:600 11.5px/1.2 var(--ft);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);margin-bottom:3px}
+.kit-h{font:700 18px/1.2 var(--fd)}
+.kit-body{flex:1 1 auto;min-height:0;display:flex;flex-direction:column}
+.kit .pick-list{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;touch-action:pan-y}
+.kit-sum{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px}
+.kit-sum .pick-ft-l{flex:1 0 100%}
+.kit-sum b{font:700 22px/1.1 var(--ft);font-variant-numeric:tabular-nums}
+.kit-n{font-size:13px;color:var(--ink2)}
+.kit-ft{flex:0 0 auto;display:flex;gap:8px;padding-top:12px}
+.kit-ft .btn{min-height:46px}
+.bump{animation:bump .45s var(--e)}
+@keyframes bump{40%{transform:scale(1.06)}}
+.kit-sel{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+.kit-sel li{display:inline-flex;align-items:center;gap:4px;background:var(--bg);border-radius:999px;padding:4px 4px 4px 11px;font-size:13px}
+.kit-sel b{font-weight:600}
+.kit-sel button{position:relative;width:24px;height:24px;border-radius:50%}
+.kit-sel button span::before,.kit-sel button span::after{content:"";position:absolute;left:7px;right:7px;top:11px;height:1.6px;background:var(--ink);transform:rotate(45deg)}
+.kit-sel button span::after{transform:rotate(-45deg)}
+.kit-pals{display:flex;gap:2px}.kit-pals[hidden]{display:none}
+.kit-pals .pal{width:36px;height:36px}.kit-pals .pal i{width:27px;height:27px}
+/* ПК: мини-меню поверх «Состава» */
+.kit.kit-mini{position:absolute;inset:0;width:auto;height:auto;max-width:none;max-height:none;border-radius:var(--r);padding:16px 18px;box-shadow:0 0 0 1.5px var(--ink);z-index:6;animation:pickin .22s var(--e)}
+.kit-mini .kit-k,.kit-mini .kit-art,.kit-mini .kit-pals,.kit-mini .kit-sel,.kit-mini .kit-wa,.kit-mini .kit-m,.kit-mini .kit-n{display:none}
+.kit-mini .kit-body{flex-direction:column-reverse}
+.kit-mini .kit-prev{flex:0 0 auto;padding-top:10px;border-top:2px dashed var(--line);margin-top:4px}
+.kit-mini .kit-sum b{font-size:20px}
+.kit-mini .kit-ft{position:absolute;right:18px;bottom:16px;padding:0}
+.kit-mini .kit-ft .btn{min-height:44px;padding-inline:20px}
+.kit-d{display:none}.kit-mini .kit-d{display:inline}
+/* телефон и планшет: отдельный экран */
+@media (max-width:1179px){
+  .kit:not(.kit-mini){width:100%;max-width:100%;height:100%;max-height:100%;height:100dvh;padding:14px var(--pad) calc(12px + env(safe-area-inset-bottom));animation:sheetin .28s var(--e)}
+  .kit:not(.kit-mini) .kit-prev{flex:0 0 auto;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-areas:"art art" "sum pal";gap:8px 12px;align-items:end;padding:8px 0 12px;border-bottom:1px solid var(--line)}
+  .kit:not(.kit-mini) .kit-art{grid-area:art;height:clamp(140px,26svh,230px);display:grid;place-items:center;background:radial-gradient(60% 70% at 50% 60%,#FBE7A6 0,transparent 75%);border-radius:18px}
+  .kit-art svg{height:100%;width:auto;max-width:100%}
+  .kit:not(.kit-mini) .kit-sum{grid-area:sum}
+  .kit:not(.kit-mini) .kit-pals{grid-area:pal;padding-bottom:2px}
+  .kit:not(.kit-mini) .kit-sel{display:none}
+  .kit-ft .btn{flex:1 1 0;padding-inline:10px;font-size:14.5px}
+  html.pick-lock,html.pick-lock body{overflow:hidden}
+}
+@media (min-width:700px) and (max-width:1179px){.kit:not(.kit-mini){width:min(720px,100%);height:min(92dvh,900px);border-radius:24px;margin:auto}}
+@media (prefers-reduced-motion:reduce){.bump,.kit{animation:none}}
+@media (max-width:1179px){.kit-ft .kit-done{flex:1.25 1 0}.kit-ft .kit-wa{flex:1 1 0}}
