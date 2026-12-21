@@ -657,3 +657,45 @@ p,.lead,.card-comp,.term p,.step-i p{text-wrap:pretty}
 @media (max-width:1179px){.total #sum-note,.total #sum-note+p{display:inline}.total #sum-note::after{content:" "}}
 .rec-cta{white-space:nowrap;padding-inline:14px;font-size:14.5px;gap:8px}html[lang="kk"] .rec-cta{white-space:normal}
 @media (max-width:1179px){.hero .fld-row{align-items:flex-end}.hero .pal-name{display:none}.hero .fld-row .fld-l{margin-bottom:8px}}
+/* подменю «добавить из прайса», 21.12.2026 */
+.lnk-add{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.lnk-add-i{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--ye);font:700 15px/1 var(--ft)}
+.crow.flash{animation:rowflash 1.2s var(--e)}
+@keyframes rowflash{0%,30%{background:#FFF0B8}100%{background:transparent}}
+.pick{display:flex;flex-direction:column;background:var(--card);z-index:6}
+.pick[hidden]{display:none}
+.pick-hd{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+.pick-h{font:700 17px/1.2 var(--fd)}
+.pick-x{position:relative;width:38px;height:38px;border-radius:50%;background:var(--bg);flex:0 0 auto}
+.pick-x span::before,.pick-x span::after{content:"";position:absolute;left:11px;right:11px;top:18px;height:2px;border-radius:2px;background:var(--ink);transform:rotate(45deg)}
+.pick-x span::after{transform:rotate(-45deg)}
+.pick-list{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;margin-inline:-6px;padding:0 6px}
+.pick-g ul{list-style:none;margin:0;padding:0}
+.pick-gh{position:sticky;top:0;z-index:1;background:var(--card);font:600 12px/1.2 var(--ft);letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);padding:14px 0 6px}
+.pick-r{display:grid;grid-template-columns:38px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line)}
+.pick-r img{width:38px;height:38px;border-radius:50%;object-fit:cover}
+.pick-n{display:block;font:500 14px/1.25 var(--ft)}
+.pick-p{display:block;font-size:12.5px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.pick-r.has .pick-n{font-weight:600}
+.pick-c .padd{width:36px;height:36px;font-size:20px}
+.pick-c .stepper{height:36px;background:transparent}.pick-c .stepper button{width:32px;height:32px;font-size:17px}.pick-c .stepper b{min-width:22px;text-align:center;font:600 14px/1 var(--ft)}
+.pick-on{width:36px;height:36px;border-radius:50%;background:var(--or);font:700 16px/1 var(--ft);display:grid;place-items:center}
+.pick-gar{grid-template-columns:minmax(0,1fr)}
+.pick-o{display:flex;flex-wrap:wrap;gap:6px}.pick-o .chip{min-height:34px;padding:5px 11px;font-size:13px}
+.pick-ft{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-top:12px;border-top:2px dashed var(--line)}
+.pick-ft-l{display:block;font-size:12px;color:var(--ink2)}
+.pick-ft b{font:700 20px/1.1 var(--ft);font-variant-numeric:tabular-nums}
+.pick-ft .btn{min-height:44px;padding-inline:20px}
+.pick-bg{position:fixed;inset:0;z-index:68;background:rgba(30,27,24,.42)}
+.pick-bg[hidden]{display:none}
+@media (min-width:1180px){
+  .pick{position:absolute;inset:0;border-radius:var(--r);padding:16px 18px;box-shadow:0 0 0 1.5px var(--ink);animation:pickin .22s var(--e)}
+}
+@media (max-width:1179px){
+  .pick{position:fixed;left:0;right:0;bottom:0;z-index:70;max-height:min(82svh,680px);border-radius:24px 24px 0 0;padding:16px var(--pad) calc(14px + env(safe-area-inset-bottom));box-shadow:0 -12px 40px rgba(30,27,24,.18);animation:sheetin .28s var(--e)}
+  html.pick-lock,html.pick-lock body{overflow:hidden}
+}
+@keyframes pickin{from{opacity:0;transform:scale(.97)}}
+@keyframes sheetin{from{transform:translateY(40px);opacity:.4}}
+@media (prefers-reduced-motion:reduce){.pick{animation:none}.crow.flash{animation:none}}
+.pick:focus{outline:none}

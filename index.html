@@ -25,7 +25,7 @@
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-400-700-cyrillic.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-400-700-latin-s.woff2" crossorigin>
 <script>if(matchMedia('(min-width:1180px) and (prefers-reduced-motion:no-preference)').matches)document.documentElement.classList.add('pre')</script>
-<link rel="stylesheet" href="styles.css?v=20261221-6">
+<link rel="stylesheet" href="styles.css?v=20261221-7">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Fun Fun Balloons","url":"https://songokura.github.io/funfunballoons/","image":"https://songokura.github.io/funfunballoons/assets/og-image.jpg","logo":"https://songokura.github.io/funfunballoons/assets/logo-480.webp","priceRange":"500-36990 KZT","telephone":"+77472348580","address":{"@type":"PostalAddress","addressLocality":"Алматы","streetAddress":"проспект Райымбека, 255","addressCountry":"KZ"},"openingHours":"Mo-Su 10:00-24:00","sameAs":["https://www.instagram.com/funfun.balloons/","https://2gis.kz/almaty/geo/70000001116837771"]}</script>
 <script src="https://lead-bot.sultan-askarov-kz.workers.dev/t.js" data-site="funfunballoons" defer></script>
 </head>
@@ -136,7 +136,13 @@
 <p class="receipt-h" data-i18n="calc.list">Состав</p>
 <ul class="rows" id="rows"></ul>
 <p class="calc-empty" id="calc-empty" hidden data-i18n="js.empty">Добавьте шары, чтобы увидеть сумму.</p>
-<a class="lnk lnk-add" href="#prays" data-i18n="calc.add">Добавить позицию из прайса</a>
+<button type="button" class="lnk lnk-add" id="pick-open" aria-expanded="false" aria-controls="pick"><span aria-hidden="true" class="lnk-add-i">+</span> <span data-i18n="calc.add">Добавить позицию из прайса</span></button>
+<div class="pick-bg" id="pick-bg" hidden></div>
+<div class="pick" id="pick" hidden tabindex="-1" role="dialog" aria-modal="false" aria-labelledby="pick-h">
+<div class="pick-hd"><p class="pick-h" id="pick-h" data-i18n="pick.h">Добавить в расчёт</p><button type="button" class="pick-x" data-pick-close data-i18n-attr="aria-label:pick.close" aria-label="Закрыть"><span aria-hidden="true"></span></button></div>
+<div class="pick-list" id="pick-list"></div>
+<div class="pick-ft"><div><span class="pick-ft-l" data-i18n="pick.sum">Сумма расчёта</span><b id="pick-sum"></b></div><button type="button" class="btn btn-k" data-pick-close data-i18n="pick.done">Готово</button></div>
+</div>
 <div class="total">
 <b id="sum"></b>
 <a class="btn btn-o rec-cta" id="cta-calc" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D1%8B." target="_blank" rel="noopener" data-wa="calc"><svg class="ic" width="20" height="20" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="hero.cta">Отправить расчёт в WhatsApp</span></a>
@@ -936,6 +942,6 @@
 </dialog>
 
 <script src="assets/vendor/gsap.min.js" defer></script>
-<script src="script.js?v=20261221-6" defer></script>
+<script src="script.js?v=20261221-7" defer></script>
 </body>
 </html>

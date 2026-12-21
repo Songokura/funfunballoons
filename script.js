@@ -2,7 +2,7 @@
   'use strict';
   var D = document, html = D.documentElement;
   html.classList.add('js');
-  var RU = /* RU:START */{"meta.title": "Гелиевые шары в Алматы - сеты с ценой | Fun Fun Balloons", "meta.desc": "Гелиевые шары в Алматы: сеты на выписку, день рождения, гендер пати и hen party, коробка-сюрприз. Состав и цена на сайте, сборка день в день, гарантия 3 дня.", "js.occ.vypiska": "Выписка", "js.occ.birthday": "День рождения", "js.occ.gender": "Гендер пати", "js.occ.hen": "Hen party", "js.occ.box": "Коробка-сюрприз", "js.pal.sun": "Оранжевый и жёлтый", "js.pal.rose": "Розовый и молочный", "js.pal.sky": "Голубой и белый", "js.pal.lilac": "Сиреневый и пастель", "js.pal.noir": "Чёрный и хром", "js.pal.gender": "Голубые и розовые шары", "js.row.dec": "Убрать один: {n}", "js.row.inc": "Добавить один: {n}", "js.sum.exact": "{s} ₸", "js.sum.from": "от {s} ₸", "js.note.from": "Цена цифры, фигуры и большого шара зависит от размера и оформления. Итог менеджер подтвердит до оплаты.", "js.note.exact": "Сумма по прайсу без доставки.", "js.tag": "Сумма расчёта: {s}", "js.empty": "Добавьте шары, чтобы увидеть сумму.", "js.item.latex": "Латекс", "js.item.chrome": "Хром", "js.item.double": "Дабл-стафф", "js.item.confetti": "С конфетти", "js.item.pompon": "С помпончиками", "js.item.foil": "Фольга", "js.item.ceil_organza": "Шар под потолок, лента органза", "js.item.ceil_wavy": "Шар под потолок, волнистая лента", "js.item.ceil_chiffon": "Шар под потолок, шифоновая лента", "js.item.ceil_satin": "Шар под потолок, атласная лента", "js.item.ceil_shaped": "Шар под потолок, фигурная лента", "js.item.ceil_float": "Парящие шары", "js.item.bubble": "Bubble", "js.item.bubble_fill": "Bubble с любым наполнением", "js.item.giant_latex": "Гигант шар (латекс)", "js.item.giant_glass": "Стеклянный гигант", "js.item.bubble_balloons": "Bubble с шарами", "js.item.bubble_bows": "Bubble с бантиками", "js.item.figure": "Фигура", "js.item.digit": "Цифра", "js.item.figure_floor": "Фигура напольная", "js.item.figure_giant": "Фигура гигант", "js.item.gender": "Gender party", "js.item.hen": "Hen party", "js.item.figure_3photo": "Фигура с 3 фото", "js.item.figure_photo": "Фигура с фото", "js.item.giant_photo": "Гигант шар с фото", "js.item.bubble_photo": "Bubble с фото и наполнением", "js.item.std_figure_photo": "Стандартная фигура с фото", "js.item.ceil_photo": "Шар под потолок с фото", "js.item.box_40": "Коробка-сюрприз 40x40", "js.item.box_60": "Коробка-сюрприз 60x60", "js.item.box_70": "Коробка-сюрприз 70x70", "js.item.garland": "Гирлянда из фотографий", "js.wa.hello": "Здравствуйте! Хочу заказать шары.", "js.wa.occ": "Повод: {o}", "js.wa.age": ", возраст: {a}", "js.wa.colors": "Цвета: {p}", "js.wa.list": "Состав:", "js.wa.total": "Сумма по прайсу: {s}", "js.wa.text": "Надпись: {t}", "js.wa.date": "Дата праздника: {d}", "js.wa.card": "Здравствуйте! Хочу заказать: {n} - {p}.", "js.wa.ask": "Здравствуйте! Подскажите цену: {n}.", "js.wa.box": "Здравствуйте! Хочу заказать коробку-сюрприз {z} - {p}.", "js.wa.ceil": "Здравствуйте! Хочу заказать шары под потолок: {v}, {q} шт - {s}.", "js.wa.form": "Здравствуйте! Заявка с сайта.", "js.wa.name": "Имя: {v}", "js.wa.phone": "Телефон: {v}", "js.wa.calc": "Расчёт: {l}, сумма по прайсу {s}", "js.cat.count": "Показано: {n}", "js.cat.h.vypiska": "Шары на выписку", "js.cat.p.vypiska": "Оформляем выписку день в день: шары под потолок, фигуры, большой шар с надписью.", "js.cat.h.birthday": "Шары на день рождения", "js.cat.h.gender": "Шары на гендер пати", "js.cat.h.hen": "Шары на hen party", "js.cat.h.box": "Коробка-сюрприз", "js.box.count": "{n} из 40", "js.box.price": "Коробка {z} - {p}", "js.box.alt": "Коробка-сюрприз {z} с надписью «{t}»", "js.rib.organza": "Органза", "js.rib.wavy": "Волнистая", "js.rib.chiffon": "Шифоновая", "js.rib.satin": "Атласная", "js.rib.shaped": "Фигурная", "js.rib.float": "Парящие шары", "js.ceil.sum": "{q} x {p} = {s}", "js.ceil.alt": "Шары под потолком, лента: {v}", "js.incalc": "В расчёте: {q}", "js.price.add": "Добавить в расчёт: {n}", "js.garland.opt": "{n} фото - {s}", "js.form.calc": "К заявке приложим ваш расчёт: {s}.", "js.err.name": "Укажите имя.", "js.err.phone": "Укажите номер телефона.", "js.err.phone2": "Проверьте номер: нужно 11 цифр, например +7 747 234 85 80.", "js.err.date": "Выберите дату праздника.", "js.err.date2": "Эта дата уже прошла. Выберите сегодняшнюю или более позднюю.", "js.err.occ": "Выберите повод."}/* RU:END */;
+  var RU = /* RU:START */{"meta.title": "Гелиевые шары в Алматы - сеты с ценой | Fun Fun Balloons", "meta.desc": "Гелиевые шары в Алматы: сеты на выписку, день рождения, гендер пати и hen party, коробка-сюрприз. Состав и цена на сайте, сборка день в день, гарантия 3 дня.", "js.occ.vypiska": "Выписка", "js.occ.birthday": "День рождения", "js.occ.gender": "Гендер пати", "js.occ.hen": "Hen party", "js.occ.box": "Коробка-сюрприз", "js.pal.sun": "Оранжевый и жёлтый", "js.pal.rose": "Розовый и молочный", "js.pal.sky": "Голубой и белый", "js.pal.lilac": "Сиреневый и пастель", "js.pal.noir": "Чёрный и хром", "js.pal.gender": "Голубые и розовые шары", "js.row.dec": "Убрать один: {n}", "js.row.inc": "Добавить один: {n}", "js.sum.exact": "{s} ₸", "js.sum.from": "от {s} ₸", "js.note.from": "Цена цифры, фигуры и большого шара зависит от размера и оформления. Итог менеджер подтвердит до оплаты.", "js.note.exact": "Сумма по прайсу без доставки.", "js.tag": "Сумма расчёта: {s}", "js.empty": "Добавьте шары, чтобы увидеть сумму.", "js.item.latex": "Латекс", "js.item.chrome": "Хром", "js.item.double": "Дабл-стафф", "js.item.confetti": "С конфетти", "js.item.pompon": "С помпончиками", "js.item.foil": "Фольга", "js.item.ceil_organza": "Шар под потолок, лента органза", "js.item.ceil_wavy": "Шар под потолок, волнистая лента", "js.item.ceil_chiffon": "Шар под потолок, шифоновая лента", "js.item.ceil_satin": "Шар под потолок, атласная лента", "js.item.ceil_shaped": "Шар под потолок, фигурная лента", "js.item.ceil_float": "Парящие шары", "js.item.bubble": "Bubble", "js.item.bubble_fill": "Bubble с любым наполнением", "js.item.giant_latex": "Гигант шар (латекс)", "js.item.giant_glass": "Стеклянный гигант", "js.item.bubble_balloons": "Bubble с шарами", "js.item.bubble_bows": "Bubble с бантиками", "js.item.figure": "Фигура", "js.item.digit": "Цифра", "js.item.figure_floor": "Фигура напольная", "js.item.figure_giant": "Фигура гигант", "js.item.gender": "Gender party", "js.item.hen": "Hen party", "js.item.figure_3photo": "Фигура с 3 фото", "js.item.figure_photo": "Фигура с фото", "js.item.giant_photo": "Гигант шар с фото", "js.item.bubble_photo": "Bubble с фото и наполнением", "js.item.std_figure_photo": "Стандартная фигура с фото", "js.item.ceil_photo": "Шар под потолок с фото", "js.item.box_40": "Коробка-сюрприз 40x40", "js.item.box_60": "Коробка-сюрприз 60x60", "js.item.box_70": "Коробка-сюрприз 70x70", "js.item.garland": "Гирлянда из фотографий", "js.wa.hello": "Здравствуйте! Хочу заказать шары.", "js.wa.occ": "Повод: {o}", "js.wa.age": ", возраст: {a}", "js.wa.colors": "Цвета: {p}", "js.wa.list": "Состав:", "js.wa.total": "Сумма по прайсу: {s}", "js.wa.text": "Надпись: {t}", "js.wa.date": "Дата праздника: {d}", "js.wa.card": "Здравствуйте! Хочу заказать: {n} - {p}.", "js.wa.ask": "Здравствуйте! Подскажите цену: {n}.", "js.wa.box": "Здравствуйте! Хочу заказать коробку-сюрприз {z} - {p}.", "js.wa.ceil": "Здравствуйте! Хочу заказать шары под потолок: {v}, {q} шт - {s}.", "js.wa.form": "Здравствуйте! Заявка с сайта.", "js.wa.name": "Имя: {v}", "js.wa.phone": "Телефон: {v}", "js.wa.calc": "Расчёт: {l}, сумма по прайсу {s}", "js.cat.count": "Показано: {n}", "js.cat.h.vypiska": "Шары на выписку", "js.cat.p.vypiska": "Оформляем выписку день в день: шары под потолок, фигуры, большой шар с надписью.", "js.cat.h.birthday": "Шары на день рождения", "js.cat.h.gender": "Шары на гендер пати", "js.cat.h.hen": "Шары на hen party", "js.cat.h.box": "Коробка-сюрприз", "js.box.count": "{n} из 40", "js.box.price": "Коробка {z} - {p}", "js.box.alt": "Коробка-сюрприз {z} с надписью «{t}»", "js.rib.organza": "Органза", "js.rib.wavy": "Волнистая", "js.rib.chiffon": "Шифоновая", "js.rib.satin": "Атласная", "js.rib.shaped": "Фигурная", "js.rib.float": "Парящие шары", "js.ceil.sum": "{q} x {p} = {s}", "js.ceil.alt": "Шары под потолком, лента: {v}", "js.incalc": "В расчёте: {q}", "js.price.add": "Добавить в расчёт: {n}", "js.garland.opt": "{n} фото - {s}", "js.form.calc": "К заявке приложим ваш расчёт: {s}.", "js.err.name": "Укажите имя.", "js.err.phone": "Укажите номер телефона.", "js.err.phone2": "Проверьте номер: нужно 11 цифр, например +7 747 234 85 80.", "js.err.date": "Выберите дату праздника.", "js.err.date2": "Эта дата уже прошла. Выберите сегодняшнюю или более позднюю.", "js.err.occ": "Выберите повод.", "pick.add": "Добавить: {n}"}/* RU:END */;
   var WA = 'https://wa.me/77472348580';
   var NB = '\u00A0';
   var RM = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -101,8 +101,10 @@
     ORDER.forEach(function (k) { var q = items[k] || 0; if (q > 0) { sum += ITEMS[k].price * q; n += q; if (ITEMS[k].from) from = true; } });
     return { sum: sum, from: from, n: n };
   }
+  var lastK = null;
   function setQty(k, q) {
     var it = ITEMS[k]; if (!it) return;
+    if (q > (S.items[k] || 0)) lastK = k;
     q = clamp(q, 0, it.max);
     if (isBox(k) && q > 0) { ORDER.forEach(function (x) { if (isBox(x)) delete S.items[x]; }); S.box = +k.slice(4); syncBoxRadio(); }
     if (q > 0) S.items[k] = q; else delete S.items[k];
@@ -659,7 +661,82 @@
       b[0].setAttribute('aria-label', t('js.row.dec', { n: n })); b[1].setAttribute('aria-label', t('js.row.inc', { n: n }));
       if (ul.children[i] !== r) ul.insertBefore(r, ul.children[i] || null);
     });
+    if (lastK && rowEls[lastK]) {
+      var row = rowEls[lastK], ur = ul.getBoundingClientRect(), rr = row.getBoundingClientRect();
+      if (rr.top < ur.top || rr.bottom > ur.bottom) ul.scrollTop += rr.top - ur.top - (ul.clientHeight - rr.height) / 2;
+      row.classList.remove('flash'); void row.offsetWidth; row.classList.add('flash');
+    }
+    lastK = null;
   }
+  /* ---------- подменю «добавить из прайса» ---------- */
+  var pickBuilt = false, pickOpener = null;
+  function buildPick() {
+    var box = $('#pick-list'); if (!box) return;
+    var h = '';
+    $$('#price .pgroup').forEach(function (g) {
+      var gt = $('.pgroup-b [data-i18n]', g), rows = $$('[data-item]', g); if (!rows.length) return;
+      h += '<section class="pick-g"><h4 class="pick-gh" data-pk-gh="' + gt.getAttribute('data-i18n') + '"></h4><ul>';
+      rows.forEach(function (r) {
+        var k = r.getAttribute('data-item'), it = ITEMS[k];
+        if (k === 'garland') {
+          h += '<li class="pick-r pick-gar" data-pk="garland"><span class="pick-n"></span><span class="pick-o">' + GARLAND.slice(1).map(function (n) { return '<button type="button" class="chip" data-garland="' + n + '"></button>'; }).join('') + '</span></li>';
+          return;
+        }
+        h += '<li class="pick-r" data-pk="' + k + '"><img src="assets/price/' + (it.thumb || 'potolok-foto') + '.webp" width="38" height="38" alt="" loading="lazy"><span class="pick-t"><span class="pick-n"></span><span class="pick-p"></span></span><span class="pick-c"></span></li>';
+      });
+      h += '</ul></section>';
+    });
+    box.innerHTML = h; pickBuilt = true;
+  }
+  function renderPick(langChanged) {
+    var p = $('#pick'); if (!p || p.hidden) return;
+    if (!pickBuilt) buildPick();
+    $$('[data-pk-gh]', p).forEach(function (e) { e.textContent = tr(e.getAttribute('data-pk-gh'), $('[data-i18n="' + e.getAttribute('data-pk-gh') + '"]').textContent); });
+    $$('.pick-r', p).forEach(function (r) {
+      var k = r.getAttribute('data-pk'), it = ITEMS[k], q = S.items[k] || 0, n = itemName(k), c = $('.pick-c', r);
+      $('.pick-n', r).textContent = n;
+      r.classList.toggle('has', q > 0);
+      if (k === 'garland') { $$('[data-garland]', r).forEach(function (b) { var m = +b.getAttribute('data-garland'); b.textContent = t('js.garland.opt', { n: m, s: money(m * 500) }); b.setAttribute('aria-pressed', String(q === m)); }); return; }
+      $('.pick-p', r).textContent = money(it.price, it.from);
+      var want = q > 0 && it.max > 1 ? 'st' : (q > 0 ? 'one' : 'add');
+      if (c._m !== want) {
+        c._m = want;
+        c.innerHTML = want === 'add' ? '<button type="button" class="padd" data-pk-d="1"><span aria-hidden="true">+</span></button>'
+          : want === 'one' ? '<button type="button" class="pick-on" data-pk-d="-1"><span aria-hidden="true">✓</span></button>'
+          : '<span class="stepper"><button type="button" data-pk-d="-1"><span aria-hidden="true">-</span></button><b></b><button type="button" data-pk-d="1"><span aria-hidden="true">+</span></button></span>';
+      }
+      var bs = $$('button', c), b = $('b', c);
+      if (b) b.textContent = q;
+      if (want === 'add') bs[0].setAttribute('aria-label', t('pick.add', { n: n }));
+      else if (want === 'one') bs[0].setAttribute('aria-label', t('js.row.dec', { n: n }));
+      else { bs[0].setAttribute('aria-label', t('js.row.dec', { n: n })); bs[1].setAttribute('aria-label', t('js.row.inc', { n: n })); }
+    });
+    var T = total(), s = $('#pick-sum'); if (s) s.textContent = T.n ? money(T.sum, T.from) : '-';
+  }
+  function openPick() {
+    var p = $('#pick'), o = $('#pick-open'); if (!p) return;
+    pickOpener = D.activeElement;
+    p.hidden = false; if (!DESK.matches) { $('#pick-bg').hidden = false; html.classList.add('pick-lock'); }
+    if (o) o.setAttribute('aria-expanded', 'true');
+    renderPick(true);
+    $('#pick-list').scrollTop = 0;
+    p.focus({ preventScroll: true });
+  }
+  function closePick() {
+    var p = $('#pick'); if (!p || p.hidden) return;
+    p.hidden = true; $('#pick-bg').hidden = true; html.classList.remove('pick-lock');
+    var o = $('#pick-open'); if (o) o.setAttribute('aria-expanded', 'false');
+    if (pickOpener && pickOpener.focus) pickOpener.focus({ preventScroll: true });
+  }
+  D.addEventListener('click', function (e) {
+    var b;
+    if ((b = e.target.closest('#pick-open'))) { e.preventDefault(); return $('#pick').hidden ? openPick() : closePick(); }
+    if (e.target.closest('[data-pick-close]') || e.target.closest('#pick-bg')) return closePick();
+    if (DESK.matches && !$('#pick').hidden && !e.target.closest('#pick')) closePick();
+    if ((b = e.target.closest('[data-pk-d]'))) { var k = b.closest('[data-pk]').getAttribute('data-pk'), d = +b.getAttribute('data-pk-d'); if (isBox(k)) return setQty(k, d > 0 ? 1 : 0); return stepQty(k, d); }
+  });
+  D.addEventListener('keydown', function (e) { if (e.key === 'Escape') closePick(); });
+
   function calcMsg() {
     var T = total(), L = [t('js.wa.hello')], o;
     if (!T.n) return L[0];
@@ -676,7 +753,7 @@
   var artTimer = null;
   function refresh(langChanged) {
     var T = total(), m = T.n ? money(T.sum, T.from) : '', e;
-    renderRows();
+    renderRows(); renderPick(langChanged);
     if ((e = $('#calc-empty'))) e.hidden = !!T.n;
     if ((e = $('.total'))) e.hidden = !T.n;
     if ((e = $('#sum'))) e.textContent = m;
