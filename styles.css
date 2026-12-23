@@ -1,6 +1,6 @@
-@font-face{font-family:'Noto Serif Display';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/noto-serif-display-500-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
-@font-face{font-family:'Noto Serif Display';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/noto-serif-display-500-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
-@font-face{font-family:'Noto Serif Display';font-style:normal;font-weight:500;font-display:swap;src:url(assets/fonts/noto-serif-display-500-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Yeseva One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/yeseva-one-cyrillic-ext.woff2) format('woff2');unicode-range:U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F}
+@font-face{font-family:'Yeseva One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/yeseva-one-cyrillic.woff2) format('woff2');unicode-range:U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116}
+@font-face{font-family:'Yeseva One';font-style:normal;font-weight:400;font-display:swap;src:url(assets/fonts/yeseva-one-latin.woff2) format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 @font-face {
   font-family: 'Montserrat';
   font-style: normal;
@@ -901,16 +901,13 @@ p,.lead,.card-comp,.term p,.step-i p{text-wrap:pretty}
 .ft-a img{background:var(--cream);border-radius:50%;padding:3px}
 .sec-price .kicker,.sec-price .lead{color:#3F3A30}
 .ceil-stage .rib[aria-pressed="true"] .rib-p{color:var(--ink)}
-/* темы-варианты (21.12.2026): ?theme=a|b|c|d, по умолчанию a */
-:root,html[data-theme="a"]{--bg:#FFF8F3;--card:#FFFFFF;--ink:#2A1B1F;--ink2:#6B5459;--or:#D62F55;--ctah:#BE2448;--ye:#FFE38F;--hi1:#FFD3DC;--hi2:#BDEBD9;--hi3:#FFE38F;--s-cat:#FFEFF2;--s-box:#FFDCE3;--s-ceil:#B3123E;--s-price:#CDEEDF;--st1:#D62F55;--st2:#FF7A59;--s-rev:#FFF0C2;--f1:#B3123E;--f2:#E0345A;--s-ft:#2A1B1F;--disc:#FFC7D3;--soft:#FFD3DC;--line:color-mix(in srgb,#2A1B1F 14%,transparent)}
-html[data-theme="b"]{--bg:#FFF8F6;--card:#FFFFFF;--ink:#2E1F2B;--ink2:#74606B;--or:#C24D6E;--ctah:#A93E5D;--ye:#FBE7B5;--hi1:#F9DCE2;--hi2:#F6E6DA;--hi3:#E9E3F4;--s-cat:#FDF0F2;--s-box:#F9DCE2;--s-ceil:#F2CBD4;--s-price:#F6E6DA;--st1:#F2C2CE;--st2:#F7DCCB;--s-rev:#FDF3E3;--f1:#F6D2DB;--f2:#FBE6DC;--s-ft:#2E1F2B;--disc:#F9D5DD;--soft:#F9DCE2;--line:color-mix(in srgb,#2E1F2B 12%,transparent)}
-html[data-theme="c"]{--bg:#F6F8FF;--card:#FFFFFF;--ink:#141B33;--ink2:#545C78;--or:#2F4FE0;--ctah:#2440C4;--ye:#FFD15C;--hi1:#D6E2FF;--hi2:#FFE3A3;--hi3:#FFD2C8;--s-cat:#EAF0FF;--s-box:#DCE7FF;--s-ceil:#142463;--s-price:#FFF0C9;--st1:#2F4FE0;--st2:#5B7CFF;--s-rev:#EEF2FF;--f1:#142463;--f2:#2F4FE0;--s-ft:#141B33;--disc:#C9D8FF;--soft:#FFE3A3;--line:color-mix(in srgb,#141B33 14%,transparent)}
-html[data-theme="d"]{--bg:#FFFBF4;--card:#FFFFFF;--ink:#1F2330;--ink2:#5C6070;--or:#6C4EE3;--ctah:#5A3CD0;--ye:#FFE27A;--hi1:#FFD1DF;--hi2:#C9F0E1;--hi3:#D9D0FF;--s-cat:#F1EEFF;--s-box:#FFE0EA;--s-ceil:#6C4EE3;--s-price:#C9F0E1;--st1:#6C4EE3;--st2:#FF7EA8;--s-rev:#FFF3C4;--f1:#6C4EE3;--f2:#9B7BFF;--s-ft:#1F2330;--disc:#FFD9E6;--soft:#C9F0E1;--line:color-mix(in srgb,#1F2330 14%,transparent)}
+/* бордовая гамма */
+:root{--bg:#FFF8F4;--card:#FFFFFF;--ink:#33101C;--ink2:#70505A;--or:#7E1737;--ctah:#64102A;--ye:#FBE3D3;--hi1:#F8D3D9;--hi2:#FBE3D3;--hi3:#F1DCE6;--s-cat:#FCEDEE;--s-box:#F8DADF;--s-ceil:#6B1230;--s-price:#FBE9E0;--st1:#7E1737;--st2:#B93A5B;--s-rev:#FCEEF0;--f1:#5E0F2A;--f2:#97244A;--s-ft:#3D0A1B;--disc:#F6C9D1;--soft:#F8D3D9;--line:color-mix(in srgb,#33101C 14%,transparent)}
 .btn-o,.bar .bar-wa,.padd,.prow.has .padd,.pick-on{background:var(--or);color:#fff}
 .btn-o:hover{background:var(--ctah);box-shadow:0 10px 24px -12px var(--or)}
 .btn-y,.bar a:not(.bar-wa),.burger{background:var(--soft)}
 .btn-y:hover{background:var(--hi1)}
-.chip[aria-pressed="true"]{background:var(--ink);border-color:var(--ink);color:var(--card)}
+.chip[aria-pressed="true"]{background:var(--or);border-color:var(--or);color:#fff}
 .kicker::before,.nav a::after,.total b::after{background:var(--or)}
 .sec-cat{background:linear-gradient(180deg,var(--bg) 0,var(--s-cat) 100%)}
 .card-art{background:radial-gradient(120% 90% at 50% 100%,var(--hi1) 0,color-mix(in srgb,var(--hi1) 35%,#fff) 50%,var(--card) 100%)}
@@ -927,7 +924,7 @@ html[data-theme="d"]{--bg:#FFFBF4;--card:#FFFFFF;--ink:#1F2330;--ink2:#5C6070;--
 .ceil-stage .rib[aria-pressed="true"]{background:var(--hi1);border-color:var(--ink)}
 .sec-price{background:var(--s-price)}
 .sec-price .kicker,.sec-price .lead{color:var(--ink)}
-.price-tg{background:var(--ink);color:var(--card);border-color:var(--ink)}
+.price-tg{background:var(--or);color:#fff;border-color:var(--or)}
 .stats{background:linear-gradient(115deg,var(--st1),var(--st2))}
 .term-ic,.rev-av{background:var(--hi1);color:var(--ink)}
 .term:nth-child(3n+2) .term-ic,.rev:nth-child(3n+2) .rev-av{background:var(--hi2);color:var(--ink)}
@@ -950,16 +947,12 @@ html[data-theme="d"]{--bg:#FFFBF4;--card:#FFFFFF;--ink:#1F2330;--ink2:#5C6070;--
 .ft .ft-a,.ft .ft-c p,.ft .ft-b,.ft .as-credit a{color:rgba(255,255,255,.68)}
 .ft .ft-b p{border-top-color:rgba(255,255,255,.14)}
 .ft-a img{background:#fff}
-/* тема b: Pinterest - пудровая роза тон-в-тон, светлые секции, серифные заголовки секций (герой не трогаем) */
-html[data-theme="b"] .sec h2,html[data-theme="b"] .formcard h2{font-family:"Noto Serif Display","Georgia",serif;font-weight:500;letter-spacing:-.005em}
-html[data-theme="b"] .sec-ceil,html[data-theme="b"] .sec-ceil h2,html[data-theme="b"] .formcard,html[data-theme="b"] .formcard h2{color:var(--ink)}
-html[data-theme="b"] .sec-ceil .head .kicker,html[data-theme="b"] .sec-ceil .head .lead,html[data-theme="b"] .formcard .kicker,html[data-theme="b"] .formcard .lead,html[data-theme="b"] .formcard .help,html[data-theme="b"] .formcard .fld-l,html[data-theme="b"] .formcard label{color:var(--ink2)}
-html[data-theme="b"] .sec-ceil .head .kicker::before,html[data-theme="b"] .formcard .kicker::before{background:var(--or)}
-html[data-theme="b"] .formcard .btn-k{background:var(--or);color:#fff}
-html[data-theme="b"] .formcard .btn-k:hover{background:var(--ctah)}
-html[data-theme="b"] .formcard .form-edit{color:var(--ink)}
-html[data-theme="b"] .stats,html[data-theme="b"] .stat b{color:var(--ink)}
-html[data-theme="b"] .stat span{color:var(--ink2)}
-html[data-theme="b"] .stat+.stat{border-left-color:color-mix(in srgb,var(--ink) 15%,transparent)}
-html[data-theme="b"] .h1-tag,html[data-theme="b"] .tag-b,html[data-theme="b"] .ptag b,html[data-theme="b"] .ceil-cap{border-color:var(--ink)}
 .sec-box .bsize:has(input:checked){background:var(--hi1);border-color:var(--ink)}
+/* заголовок первого экрана */
+#h1{font-family:"Yeseva One","Georgia",serif;font-weight:400;letter-spacing:0;color:var(--or)}
+#h1 .h1-tag{color:var(--or);border-color:var(--or)}
+#h1 .h1-tag::before{border-color:var(--or)}
+@media (max-width:1179px){html[lang="kk"] #h1 .h1-tag{margin-top:.5em}}
+.lang{background:var(--s-box)}
+.ceil-stage .btn-k{background:var(--soft);color:var(--ink)}
+@media (max-width:400px){html[lang="kk"] .hero-cta .lnk-ig{font-size:12.5px;padding-inline:4px;min-width:0}}
