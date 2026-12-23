@@ -525,7 +525,7 @@ html.pick-lock,html.pick-lock body{overflow:hidden}
   .dlg{overflow:hidden}
   .dlg-in{grid-template-columns:minmax(0,1fr) minmax(0,1fr);height:min(760px,calc(100svh - 24px))}
   .dlg-ph{aspect-ratio:auto;flex:1 1 auto;min-height:0}
-  .dlg-t{padding:28px 28px 0;overflow:auto;overscroll-behavior:contain}
+  .dlg-t{margin-top:62px;padding:0 28px;overflow:auto;overscroll-behavior:contain}
   .dlg-foot{margin-inline:-28px;padding-inline:28px}
 }
 .dlg-photo{width:fit-content;max-width:calc(100vw - 24px);overflow:hidden}
