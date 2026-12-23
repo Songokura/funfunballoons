@@ -26,7 +26,7 @@
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-400-700-cyrillic.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="assets/fonts/onest-400-700-latin-s.woff2" crossorigin>
 <script>if(matchMedia('(min-width:1180px) and (prefers-reduced-motion:no-preference)').matches)document.documentElement.classList.add('pre')</script>
-<link rel="stylesheet" href="styles.css?v=20261223-1">
+<link rel="stylesheet" href="styles.css?v=20261223-3">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Store","name":"Fun Fun Balloons","url":"https://songokura.github.io/funfunballoons/","image":"https://songokura.github.io/funfunballoons/assets/og-image.jpg?v=20261223","logo":"https://songokura.github.io/funfunballoons/assets/logo-480.webp","priceRange":"500-36990 KZT","telephone":"+77472348580","address":{"@type":"PostalAddress","addressLocality":"Алматы","streetAddress":"проспект Райымбека, 255","addressCountry":"KZ"},"openingHours":"Mo-Su 10:00-24:00","sameAs":["https://www.instagram.com/funfun.balloons/","https://2gis.kz/almaty/geo/70000001116837771"]}</script>
 <script src="https://lead-bot.sultan-askarov-kz.workers.dev/t.js" data-site="funfunballoons" defer></script>
 </head>
@@ -82,7 +82,7 @@
 
 <main id="main">
 
-<section class="hero" id="raschet">
+<section class="hero" id="raschet"><span class="anc" id="hen-party"></span>
 <div class="wrap hero-grid">
 <div class="hero-scene">
 <div class="scene" id="scene" role="img" data-i18n-attr="aria-label:hero.scene" aria-label="Связка гелиевых шаров с биркой, на которой указана сумма расчёта">
@@ -94,7 +94,7 @@
 <p class="kicker" data-i18n="hero.kicker">АЛМАТЫ · ОНЛАЙН-МАГАЗИН · 10:00-00:00</p>
 <h1 id="h1"><span class="h1-a" data-i18n="hero.h1a">Гелиевые шары в&nbsp;Алматы</span> <span class="h1-tag"><span data-i18n="hero.h1b">с&nbsp;расчётом до&nbsp;заказа</span></span></h1>
 </div>
-<p class="lead" data-i18n="hero.lead">Выберите повод, возраст и цвета - сразу видны состав и сумма. Латексный шар за 900 ₸, сет от 12 000 ₸, сборка день в день.</p>
+<p class="lead" data-i18n="hero.lead">Выберите повод, возраст и цвета - сразу видны состав и сумма. Латексный шар за 900 ₸, сет от 9 000 ₸, сборка день в день.</p>
 </div>
 <div class="calc" id="calc">
 <div class="calc-ctl">
@@ -154,21 +154,22 @@
 </section>
 
 <section class="sec sec-cat" id="katalog">
-<span class="anc" id="vypiska"></span><span class="anc" id="den-rozhdeniya"></span><span class="anc" id="gender-pati"></span><span class="anc" id="hen-party"></span>
+<span class="anc" id="vypiska"></span><span class="anc" id="den-rozhdeniya"></span><span class="anc" id="gender-pati"></span><span class="anc" id="akcii"></span><span class="anc" id="dopolneniya"></span>
 <div class="wrap">
 <div class="head">
 <p class="kicker" data-i18n="cat.kicker">КАТАЛОГ</p>
 <h2 data-i18n="cat.h2">Шары по поводу и возрасту</h2>
-<p class="lead" data-i18n="cat.lead">У карточки с фотографией - выполненный заказ. Карточка «Расчёт по прайсу» показывает состав, который можно изменить.</p>
+<p class="lead" data-i18n="cat.lead">На фотографиях - выполненные заказы и товары магазина. Откройте карточку, чтобы посмотреть состав, цену и добавить дополнения к заказу.</p>
 </div>
 <div class="filters">
 <div class="chips" id="f-occ" role="group" aria-labelledby="l-occ">
 <button type="button" class="chip" data-f="all" aria-pressed="true" data-i18n="cat.all">Все</button>
+<button type="button" class="chip" data-f="akcii" aria-pressed="false" data-i18n="cat.occ.akcii">Акции</button>
 <button type="button" class="chip" data-f="vypiska" aria-pressed="false" data-i18n="js.occ.vypiska">Выписка</button>
 <button type="button" class="chip" data-f="birthday" aria-pressed="false" data-i18n="js.occ.birthday">День рождения</button>
 <button type="button" class="chip" data-f="gender" aria-pressed="false" data-i18n="js.occ.gender">Гендер пати</button>
-<button type="button" class="chip" data-f="hen" aria-pressed="false" data-i18n="cat.occ.hen">Hen party (девичник)</button>
 <button type="button" class="chip" data-f="box" aria-pressed="false" data-i18n="js.occ.box">Коробка-сюрприз</button>
+<button type="button" class="chip" data-f="dop" aria-pressed="false" data-i18n="cat.occ.dop">Дополнения</button>
 </div>
 <div class="chips chips-age" id="f-age" role="group" hidden>
 <span class="fld-l" data-i18n="cat.age">Возраст</span>
@@ -184,286 +185,793 @@
 </div>
 </div>
 <div class="grid grid-cat" id="cat-grid">
-<article id="card-c42" class="card card-photo rv" data-card="c42" data-occ="birthday" data-kind="photo" data-age="2" data-price="20800" data-preset="latex:9,foil:1,digit:1,figure:1" data-pal="lilac" data-setage="8">
+<article id="card-c42" class="card card-photo rv" data-card="c42" data-gal="set-tort-8" data-occ="birthday" data-kind="photo" data-age="2" data-price="20800" data-preset="latex:9,foil:1,digit:1,figure:1" data-pal="lilac" data-setage="8">
 <div class="card-media">
 <img src="assets/photos/set-tort-8-720.webp" srcset="assets/photos/set-tort-8-720.webp 720w, assets/photos/set-tort-8.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Сет шаров: сиреневая цифра 8, фигура в виде торта, сердце и пастельные латексные шары" data-i18n-attr="alt:c42.alt">
 <span class="ptag"><b data-ptag>20 800 ₸</b></span>
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="c42.t">Сет с цифрой и тортом</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="c42" data-i18n="c42.t">Сет с цифрой и тортом</button></h3>
 <p class="card-comp" data-i18n="c42.d">9 латексных шаров, 1 фольгированный шар, 1 цифра, 1 фигура</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9%20%D0%B8%20%D1%82%D0%BE%D1%80%D1%82%D0%BE%D0%BC%20-%2020%C2%A0800%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<button type="button" class="lnk" data-edit data-i18n="btn.edit">Изменить состав</button>
+<button type="button" class="lnk" data-open="c42" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-c45" class="card card-photo rv" data-card="c45" data-occ="birthday" data-kind="photo" data-age="4" data-price="26000" data-preset="latex:7,chrome:3,giant_glass:1" data-pal="sky" data-setage="30">
+<article id="card-b39" class="card card-photo rv" data-card="b39" data-gal="set-mashinka" data-occ="birthday akcii" data-price="10000" data-preset="figure:1,latex:5" data-pal="sun" data-kind="photo" data-age="2">
+<div class="card-media">
+<img src="assets/photos/set-mashinka-720.webp" srcset="assets/photos/set-mashinka-720.webp 720w, assets/photos/set-mashinka.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Фигура в виде красной гоночной машины и связка латексных шаров" data-i18n-attr="alt:b39.alt">
+<span class="ptag"><b data-ptag>10 000 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="b39" data-i18n="b39.t">Сет с гоночной машиной</button></h3>
+<p class="card-comp" data-i18n="b39.d">Фигура «гоночная машина», связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B3%D0%BE%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%D0%B9%20-%2010%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="b39" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s74" class="card card-photo rv" data-card="s74" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-74">
+<div class="card-media">
+<img src="assets/photos/set-9490-74-720.webp" srcset="assets/photos/set-9490-74-720.webp 720w, assets/photos/set-9490-74.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Красный, серебро, чёрный»" data-i18n-attr="alt:s74.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s74" data-i18n="s74.t">Сет «Красный, серебро, чёрный»</button></h3>
+<p class="card-comp" data-i18n="s74.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D1%8B%D0%B9%2C%20%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%2C%20%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s74" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-w64" class="card card-photo rv" data-card="w64" data-occ="vypiska" data-age="" data-gal="vypiska-kolyaska vypiska-kolyaska-2">
+<div class="card-media">
+<img src="assets/photos/vypiska-kolyaska-720.webp" srcset="assets/photos/vypiska-kolyaska-720.webp 720w, assets/photos/vypiska-kolyaska.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Выписка с коляской" data-i18n-attr="alt:w64.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="w64" data-i18n="w64.t">Выписка с коляской</button></h3>
+<p class="card-comp" data-i18n="w64.d">Фигура «коляска», большой голубой шар с надписью, связка шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D1%81%20%D0%BA%D0%BE%D0%BB%D1%8F%D1%81%D0%BA%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="w64" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-xdoll" class="card card-photo rv" data-card="xdoll" data-occ="box" data-age="" data-price="16500" data-gal="korobka-kukly">
+<div class="card-media">
+<img src="assets/photos/korobka-kukly-720.webp" srcset="assets/photos/korobka-kukly-720.webp 720w, assets/photos/korobka-kukly.webp 948w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="1193" loading="lazy" decoding="async" alt="Коробка с музыкальными куклами" data-i18n-attr="alt:xdoll.t">
+<span class="ptag"><b data-ptag>16 500 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="xdoll" data-i18n="xdoll.t">Коробка с музыкальными куклами</button></h3>
+<p class="card-comp" data-i18n="xdoll.d">Коробка 40x40, 10 мини-шаров, музыкальные куклы 32 см</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC%D0%B8%20%D0%BA%D1%83%D0%BA%D0%BB%D0%B0%D0%BC%D0%B8%20-%2016%C2%A0500%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="xdoll" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-pgirl" class="card card-photo rv" data-card="pgirl" data-occ="birthday akcii" data-age="1 2" data-price="9000" data-preset="figure:1,latex:5" data-pal="rose" data-gal="akciya-devochka akciya-devochka-2 akciya-devochka-3 akciya-devochka-4">
+<div class="card-media">
+<img src="assets/photos/akciya-devochka-720.webp" width="640" height="955" loading="lazy" decoding="async" alt="Сет для девочки: персонаж и 5 шаров" data-i18n-attr="alt:pgirl.t">
+<span class="ptag"><b data-ptag>9 000 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="pgirl" data-i18n="pgirl.t">Сет для девочки: персонаж и 5 шаров</button></h3>
+<p class="card-comp" data-i18n="pgirl.d">1 фигура любимого персонажа, 5 шаров. Персонажа и цвета выбираете вы</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%B4%D0%B5%D0%B2%D0%BE%D1%87%D0%BA%D0%B8%3A%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%20%D0%B8%205%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%209%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="pgirl" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n51" class="card card-photo rv" data-card="n51" data-occ="birthday" data-age="2" data-gal="set-edinorog-5">
+<div class="card-media">
+<img src="assets/photos/set-edinorog-5-720.webp" srcset="assets/photos/set-edinorog-5-720.webp 720w, assets/photos/set-edinorog-5.webp 1199w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="961" loading="lazy" decoding="async" alt="Сет с единорогом и цифрой" data-i18n-attr="alt:n51.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n51" data-i18n="n51.t">Сет с единорогом и цифрой</button></h3>
+<p class="card-comp" data-i18n="n51.d">Фигура «единорог», цифра, сердце с именем, шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D1%80%D0%BE%D0%B3%D0%BE%D0%BC%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n51" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s81" class="card card-photo rv" data-card="s81" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-81">
+<div class="card-media">
+<img src="assets/photos/set-9490-81-720.webp" srcset="assets/photos/set-9490-81-720.webp 720w, assets/photos/set-9490-81.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Розовый и голубой»" data-i18n-attr="alt:s81.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s81" data-i18n="s81.t">Сет «Розовый и голубой»</button></h3>
+<p class="card-comp" data-i18n="s81.d">Фольгированная звезда с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A0%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B8%20%D0%B3%D0%BE%D0%BB%D1%83%D0%B1%D0%BE%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s81" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-y88" class="card card-photo rv" data-card="y88" data-occ="box" data-age="" data-gal="korobka-kotiki">
+<div class="card-media">
+<img src="assets/photos/korobka-kotiki-720.webp" srcset="assets/photos/korobka-kotiki-720.webp 720w, assets/photos/korobka-kotiki.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с фигурами котиков" data-i18n-attr="alt:y88.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y88" data-i18n="y88.t">Коробка с фигурами котиков</button></h3>
+<p class="card-comp" data-i18n="y88.d">Коробка с надписью, 2 фигуры «котик», шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D0%BC%D0%B8%20%D0%BA%D0%BE%D1%82%D0%B8%D0%BA%D0%BE%D0%B2." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y88" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-pboy" class="card card-photo rv" data-card="pboy" data-occ="birthday akcii" data-age="1 2" data-price="10000" data-preset="figure:1,latex:5" data-pal="sun" data-gal="akciya-malchik akciya-malchik-2 akciya-malchik-3">
+<div class="card-media">
+<img src="assets/photos/akciya-malchik-720.webp" width="626" height="900" loading="lazy" decoding="async" alt="Сет для мальчика: персонаж и 5 шаров" data-i18n-attr="alt:pboy.t">
+<span class="ptag"><b data-ptag>10 000 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="pboy" data-i18n="pboy.t">Сет для мальчика: персонаж и 5 шаров</button></h3>
+<p class="card-comp" data-i18n="pboy.d">1 фигура любимого персонажа, 5 шаров. Персонажа и цвета выбираете вы</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D0%B0%D0%BB%D1%8C%D1%87%D0%B8%D0%BA%D0%B0%3A%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%20%D0%B8%205%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%2010%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="pboy" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-c45" class="card card-photo rv" data-card="c45" data-gal="set-steklyannyy-gigant" data-occ="birthday" data-kind="photo" data-age="4" data-price="26000" data-preset="latex:7,chrome:3,giant_glass:1" data-pal="sky" data-setage="30">
 <div class="card-media">
 <img src="assets/photos/set-steklyannyy-gigant-720.webp" srcset="assets/photos/set-steklyannyy-gigant-720.webp 720w, assets/photos/set-steklyannyy-gigant.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Сет шаров: тёмно-синий стеклянный гигант с надписью, синие, голубые, белые шары и шары хром" data-i18n-attr="alt:c45.alt">
 <span class="ptag"><b data-ptag>26 000 ₸</b></span>
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="c45.t">Сет со стеклянным гигантом</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="c45" data-i18n="c45.t">Сет со стеклянным гигантом</button></h3>
 <p class="card-comp" data-i18n="c45.d">7 латексных шаров, 3 шара хром, 1 стеклянный гигант</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B5%D0%BA%D0%BB%D1%8F%D0%BD%D0%BD%D1%8B%D0%BC%20%D0%B3%D0%B8%D0%B3%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%20-%2026%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<button type="button" class="lnk" data-edit data-i18n="btn.edit">Изменить состав</button>
+<button type="button" class="lnk" data-open="c45" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-c55" class="card card-photo rv" data-card="c55" data-occ="birthday" data-kind="photo" data-age="4" data-price="27250" data-preset="double:15,digit:2" data-pal="rose" data-setage="18">
+<article id="card-dnad" class="card card-photo rv" data-card="dnad" data-occ="dop" data-age="" data-price="2500" data-unit="banner" data-gal="nadpis-serebro nadpis-shampan nadpis-chernaya nadpis-rozovoe-zoloto nadpis-belaya">
+<div class="card-media">
+<img src="assets/photos/nadpis-serebro-720.webp" srcset="assets/photos/nadpis-serebro-720.webp 720w, assets/photos/nadpis-serebro.webp 900w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="1280" loading="lazy" decoding="async" alt="Надпись Happy Birthday на стену" data-i18n-attr="alt:dnad.t">
+<span class="ptag"><b data-ptag>2 500 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-dop" data-i18n="lbl.dop">Дополнение</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="dnad" data-i18n="dnad.t">Надпись Happy Birthday на стену</button></h3>
+<p class="card-comp" data-i18n="dnad.d">Фольгированные буквы, цвет на выбор: серебро, шампань, чёрный, розовое золото</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9D%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C%20Happy%20Birthday%20%D0%BD%D0%B0%20%D1%81%D1%82%D0%B5%D0%BD%D1%83%20-%202%C2%A0500%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="dnad" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n23" class="card card-photo rv" data-card="n23" data-occ="birthday" data-age="2" data-gal="set-kubiki-6 set-kubiki-6-2">
+<div class="card-media">
+<img src="assets/photos/set-kubiki-6-720.webp" srcset="assets/photos/set-kubiki-6-720.webp 720w, assets/photos/set-kubiki-6.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с кубиками и цифрой" data-i18n-attr="alt:n23.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n23" data-i18n="n23.t">Сет с кубиками и цифрой</button></h3>
+<p class="card-comp" data-i18n="n23.d">Фигура игрового персонажа, 3 куба, зелёная цифра</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%BA%D1%83%D0%B1%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n23" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s82" class="card card-photo rv" data-card="s82" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-82">
+<div class="card-media">
+<img src="assets/photos/set-9490-82-720.webp" srcset="assets/photos/set-9490-82-720.webp 720w, assets/photos/set-9490-82.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Чёрный и золото»" data-i18n-attr="alt:s82.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s82" data-i18n="s82.t">Сет «Чёрный и золото»</button></h3>
+<p class="card-comp" data-i18n="s82.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B8%20%D0%B7%D0%BE%D0%BB%D0%BE%D1%82%D0%BE%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s82" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-w41" class="card card-photo rv" data-card="w41" data-occ="vypiska" data-age="" data-gal="vypiska-dinozavr vypiska-dinozavr-2 vypiska-dinozavr-3">
+<div class="card-media">
+<img src="assets/photos/vypiska-dinozavr-720.webp" srcset="assets/photos/vypiska-dinozavr-720.webp 720w, assets/photos/vypiska-dinozavr.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Выписка с динозавром и облаком" data-i18n-attr="alt:w41.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="w41" data-i18n="w41.t">Выписка с динозавром и облаком</button></h3>
+<p class="card-comp" data-i18n="w41.d">Фигуры «динозавр» и «облако», большой шар с именем, ростом и весом, шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D1%81%20%D0%B4%D0%B8%D0%BD%D0%BE%D0%B7%D0%B0%D0%B2%D1%80%D0%BE%D0%BC%20%D0%B8%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE%D0%BC." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="w41" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-y5" class="card card-photo rv" data-card="y5" data-occ="box" data-age="" data-gal="korobka-policiya-3">
+<div class="card-media">
+<img src="assets/photos/korobka-policiya-3-720.webp" srcset="assets/photos/korobka-policiya-3-720.webp 720w, assets/photos/korobka-policiya-3.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с полицейской машиной и цифрой" data-i18n-attr="alt:y5.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y5" data-i18n="y5.t">Коробка с полицейской машиной и цифрой</button></h3>
+<p class="card-comp" data-i18n="y5.d">Коробка с надписью, фигура «полицейская машина», цифра, синие и серебряные шары</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D0%BF%D0%BE%D0%BB%D0%B8%D1%86%D0%B5%D0%B9%D1%81%D0%BA%D0%BE%D0%B9%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%D0%B9%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y5" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-c55" class="card card-photo rv" data-card="c55" data-gal="set-18-bantiki" data-occ="birthday" data-kind="photo" data-age="4" data-price="27250" data-preset="double:15,digit:2" data-pal="rose" data-setage="18">
 <div class="card-media">
 <img src="assets/photos/set-18-bantiki-720.webp" srcset="assets/photos/set-18-bantiki-720.webp 720w, assets/photos/set-18-bantiki.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Сет шаров: розовые цифры 1 и 8 и фонтан из шаров с бантиками" data-i18n-attr="alt:c55.alt">
 <span class="ptag"><b data-ptag>27 250 ₸</b></span>
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="c55.t">Сет с бантиками и цифрами</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="c55" data-i18n="c55.t">Сет с бантиками и цифрами</button></h3>
 <p class="card-comp" data-i18n="c55.d">15 стеклянных шаров (двойных) с бантиками, 2 цифры</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B1%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%B0%D0%BC%D0%B8%20-%2027%C2%A0250%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<button type="button" class="lnk" data-edit data-i18n="btn.edit">Изменить состав</button>
+<button type="button" class="lnk" data-open="c55" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-c61" class="card card-photo rv" data-card="c61" data-occ="birthday" data-kind="photo" data-age="4" data-price="19300" data-preset="latex:3,chrome:2,figure:2" data-pal="noir" data-setage="30">
+<article id="card-ckit" class="card card-photo rv" data-card="ckit" data-occ="birthday akcii" data-age="1 2 3 4" data-price="12000" data-preset="digit:1,latex:7" data-pal="sun" data-setage="7" data-gal="komplekt-tsifra-7">
+<div class="card-media">
+<img src="assets/photos/komplekt-tsifra-7-720.webp" width="640" height="964" loading="lazy" decoding="async" alt="Комплект: цифра и 7 шаров" data-i18n-attr="alt:ckit.t">
+<span class="ptag"><b data-ptag>12 000 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="ckit" data-i18n="ckit.t">Комплект: цифра и 7 шаров</button></h3>
+<p class="card-comp" data-i18n="ckit.d">Фольгированная цифра и 7 воздушных шаров, цвета на выбор</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%3A%20%D1%86%D0%B8%D1%84%D1%80%D0%B0%20%D0%B8%207%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%2012%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="ckit" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n37" class="card card-photo rv" data-card="n37" data-occ="birthday" data-age="2" data-gal="set-kotenok-10 set-kotenok-10-2">
+<div class="card-media">
+<img src="assets/photos/set-kotenok-10-720.webp" srcset="assets/photos/set-kotenok-10-720.webp 720w, assets/photos/set-kotenok-10.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с котёнком и цифрами" data-i18n-attr="alt:n37.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n37" data-i18n="n37.t">Сет с котёнком и цифрами</button></h3>
+<p class="card-comp" data-i18n="n37.d">Фигура «котёнок», 2 цифры, связка разноцветных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%BA%D0%BE%D1%82%D1%91%D0%BD%D0%BA%D0%BE%D0%BC%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%B0%D0%BC%D0%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n37" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s79" class="card card-photo rv" data-card="s79" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-79">
+<div class="card-media">
+<img src="assets/photos/set-9490-79-720.webp" srcset="assets/photos/set-9490-79-720.webp 720w, assets/photos/set-9490-79.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Розовый и белый»" data-i18n-attr="alt:s79.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s79" data-i18n="s79.t">Сет «Розовый и белый»</button></h3>
+<p class="card-comp" data-i18n="s79.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A0%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%B8%20%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s79" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-v17" class="card card-buyer rv" data-card="v17" data-gal="vypiska" data-occ="vypiska" data-kind="buyer">
+<div class="card-media">
+<img src="assets/photos/vypiska-720.webp" srcset="assets/photos/vypiska-720.webp 720w, assets/photos/vypiska.webp 960w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Комната после выписки: фигуры мишки и облака, белые и голубые шары под потолком" data-i18n-attr="alt:v17.alt">
+</div><div class="card-body">
+<span class="lbl lbl-buyer" data-i18n="lbl.buyer">Фото покупателя</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="v17" data-i18n="v17.t">Выписка: мишка и облако</button></h3>
+<p class="card-comp" data-i18n="v17.d">Фигуры «мишка» и «облако», шары под потолок, латексные шары и шары хром в бело-голубых тонах</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%3A%20%D0%BC%D0%B8%D1%88%D0%BA%D0%B0%20%D0%B8%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="v17" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-y17" class="card card-photo rv" data-card="y17" data-occ="box" data-age="" data-gal="korobka-bantiki-4">
+<div class="card-media">
+<img src="assets/photos/korobka-bantiki-4-720.webp" srcset="assets/photos/korobka-bantiki-4-720.webp 720w, assets/photos/korobka-bantiki-4.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с бантиками и цифрой" data-i18n-attr="alt:y17.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y17" data-i18n="y17.t">Коробка с бантиками и цифрой</button></h3>
+<p class="card-comp" data-i18n="y17.d">Коробка с надписью и рисунком бантиков, розовая цифра, шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D0%B1%D0%B0%D0%BD%D1%82%D0%B8%D0%BA%D0%B0%D0%BC%D0%B8%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y17" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-b41" class="card card-photo rv" data-card="b41" data-gal="set-supergeroy" data-occ="birthday akcii" data-price="9000" data-preset="figure:1,latex:5" data-pal="sun" data-kind="photo" data-age="2">
+<div class="card-media">
+<img src="assets/photos/set-supergeroy-720.webp" srcset="assets/photos/set-supergeroy-720.webp 720w, assets/photos/set-supergeroy.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Фигура супергероя, красные шары в горошек и голубые шары" data-i18n-attr="alt:b41.alt">
+<span class="ptag"><b data-ptag>9 000 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="b41" data-i18n="b41.t">Сет с супергероем</button></h3>
+<p class="card-comp" data-i18n="b41.d">Фигура «супергерой», красные шары в горошек и голубые шары</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B5%D0%BC%20-%209%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="b41" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n61" class="card card-photo rv" data-card="n61" data-occ="birthday" data-age="1" data-gal="set-mishka-samolet-1">
+<div class="card-media">
+<img src="assets/photos/set-mishka-samolet-1-720.webp" srcset="assets/photos/set-mishka-samolet-1-720.webp 720w, assets/photos/set-mishka-samolet-1.webp 899w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="1281" loading="lazy" decoding="async" alt="Сет с мишкой в самолёте" data-i18n-attr="alt:n61.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n61" data-i18n="n61.t">Сет с мишкой в самолёте</button></h3>
+<p class="card-comp" data-i18n="n61.d">Фигура «мишка в самолёте», цифра, пастельные латексные шары</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%BC%D0%B8%D1%88%D0%BA%D0%BE%D0%B9%20%D0%B2%20%D1%81%D0%B0%D0%BC%D0%BE%D0%BB%D1%91%D1%82%D0%B5." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n61" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-c61" class="card card-photo rv" data-card="c61" data-gal="set-muzhskoy" data-occ="birthday" data-kind="photo" data-age="4" data-price="19300" data-preset="latex:3,chrome:2,figure:2" data-pal="noir" data-setage="30">
 <div class="card-media">
 <img src="assets/photos/set-muzhskoy-720.webp" srcset="assets/photos/set-muzhskoy-720.webp 720w, assets/photos/set-muzhskoy.webp 1428w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="807" loading="lazy" decoding="async" alt="Сет шаров: фигуры в виде пивной кружки, пиццы и рыбы, чёрные шары" data-i18n-attr="alt:c61.alt">
 <span class="ptag"><b data-ptag>19 300 ₸</b></span>
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="c61.t">Сет с фигурами</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="c61" data-i18n="c61.t">Сет с фигурами</button></h3>
 <p class="card-comp" data-i18n="c61.d">3 латексных шара, 2 шара хром, 2 фигуры</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%D0%BC%D0%B8%20-%2019%C2%A0300%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<button type="button" class="lnk" data-edit data-i18n="btn.edit">Изменить состав</button>
+<button type="button" class="lnk" data-open="c61" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-c48" class="card card-photo rv" data-card="c48" data-occ="birthday" data-kind="photo" data-age="4" data-price="36990">
+<article id="card-s75" class="card card-photo rv" data-card="s75" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-75">
+<div class="card-media">
+<img src="assets/photos/set-9490-75-720.webp" srcset="assets/photos/set-9490-75-720.webp 720w, assets/photos/set-9490-75.webp 1183w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Лавандовый, серебро, чёрный»" data-i18n-attr="alt:s75.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s75" data-i18n="s75.t">Сет «Лавандовый, серебро, чёрный»</button></h3>
+<p class="card-comp" data-i18n="s75.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%9B%D0%B0%D0%B2%D0%B0%D0%BD%D0%B4%D0%BE%D0%B2%D1%8B%D0%B9%2C%20%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%2C%20%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s75" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-w52" class="card card-photo rv" data-card="w52" data-occ="vypiska" data-age="" data-gal="vypiska-rozovaya">
+<div class="card-media">
+<img src="assets/photos/vypiska-rozovaya-720.webp" srcset="assets/photos/vypiska-rozovaya-720.webp 720w, assets/photos/vypiska-rozovaya.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Выписка в розовых тонах" data-i18n-attr="alt:w52.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="w52" data-i18n="w52.t">Выписка в розовых тонах</button></h3>
+<p class="card-comp" data-i18n="w52.d">Большой прозрачный шар с надписью и бантиками, связка прозрачных и розовых шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D0%B2%20%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D1%85%20%D1%82%D0%BE%D0%BD%D0%B0%D1%85." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="w52" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-xcar" class="card card-photo rv" data-card="xcar" data-occ="box" data-age="" data-price="14000" data-gal="korobka-mashinka">
+<div class="card-media">
+<img src="assets/photos/korobka-mashinka-720.webp" srcset="assets/photos/korobka-mashinka-720.webp 720w, assets/photos/korobka-mashinka.webp 998w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с машинкой на радиоуправлении" data-i18n-attr="alt:xcar.t">
+<span class="ptag"><b data-ptag>14 000 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="xcar" data-i18n="xcar.t">Коробка с машинкой на радиоуправлении</button></h3>
+<p class="card-comp" data-i18n="xcar.d">Коробка, 5 мини-шаров, музыкальная машинка на радиоуправлении, светящиеся колёса</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BA%D0%BE%D0%B9%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20-%2014%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="xcar" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n63" class="card card-photo rv" data-card="n63" data-occ="birthday" data-age="1" data-gal="set-mishka-1">
+<div class="card-media">
+<img src="assets/photos/set-mishka-1-720.webp" srcset="assets/photos/set-mishka-1-720.webp 720w, assets/photos/set-mishka-1.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с мишкой и цифрой" data-i18n-attr="alt:n63.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n63" data-i18n="n63.t">Сет с мишкой и цифрой</button></h3>
+<p class="card-comp" data-i18n="n63.d">Фигура «мишка», цифра, белые, зелёные и бежевые шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%BC%D0%B8%D1%88%D0%BA%D0%BE%D0%B9%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n63" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-dgir" class="card card-photo rv" data-card="dgir" data-occ="dop" data-age="" data-price="500" data-unit="garland" data-gal="girlyanda-foto girlyanda-foto-2 girlyanda-foto-3">
+<div class="card-media">
+<img src="assets/photos/girlyanda-foto-720.webp" srcset="assets/photos/girlyanda-foto-720.webp 720w, assets/photos/girlyanda-foto.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Гирлянда с фотографиями" data-i18n-attr="alt:dgir.t">
+<span class="ptag"><b data-ptag>500 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-dop" data-i18n="lbl.dop">Дополнение</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="dgir" data-i18n="dgir.t">Гирлянда с фотографиями</button></h3>
+<p class="card-comp" data-i18n="dgir.d">Гирлянда из ваших фотографий: 7, 9 или 15 фото</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%93%D0%B8%D1%80%D0%BB%D1%8F%D0%BD%D0%B4%D0%B0%20%D1%81%20%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%D0%BC%D0%B8%20-%20500%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="dgir" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-c48" class="card card-photo rv" data-card="c48" data-gal="set-rose-gold set-rose-gold-2 set-rose-gold-3" data-occ="birthday" data-kind="photo" data-age="4" data-price="36990">
 <div class="card-media">
 <img src="assets/photos/set-rose-gold-720.webp" srcset="assets/photos/set-rose-gold-720.webp 720w, assets/photos/set-rose-gold.webp 1411w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="816" loading="lazy" decoding="async" alt="Гостиничный номер, оформленный шарами цвета розового золота: цифра 27, сердца и шары под потолком" data-i18n-attr="alt:c48.alt">
 <span class="ptag"><b data-ptag>36 990 ₸</b></span>
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="c48.t">Сет ROSE GOLD</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="c48" data-i18n="c48.t">Сет ROSE GOLD</button></h3>
 <p class="card-comp" data-i18n="c48.d">Оформление номера: цифра 27, сердца, шары под потолок</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20ROSE%20GOLD%20-%2036%C2%A0990%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<button type="button" class="lnk" data-open="c48" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-ckit" class="card card-draw rv" data-card="ckit" data-occ="birthday" data-kind="draw" data-age="1 2 3 4" data-price="12000" data-preset="digit:1,latex:7" data-pal="sun" data-setage="5">
+<article id="card-s80" class="card card-photo rv" data-card="s80" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-80">
 <div class="card-media">
-<div class="card-art" data-art="digit:1,latex:7" data-art-pal="sun" data-art-occ="birthday" data-art-age="5" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>12 000 ₸</b></span>
+<img src="assets/photos/set-9490-80-720.webp" srcset="assets/photos/set-9490-80-720.webp 720w, assets/photos/set-9490-80.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Фуксия, серебро, чёрный»" data-i18n-attr="alt:s80.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
 </div><div class="card-body">
-<span class="lbl lbl-draw" data-i18n="lbl.draw">Рисунок состава</span>
-<h3 class="card-title" data-i18n="ckit.t">Комплект: цифра и 7 шаров</h3>
-<p class="card-comp" data-i18n="ckit.d">Фольгированная цифра и 7 воздушных шаров, цвета на выбор</p>
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s80" data-i18n="s80.t">Сет «Фуксия, серебро, чёрный»</button></h3>
+<p class="card-comp" data-i18n="s80.d">Фольгированное сердце с надписью, связка латексных шаров</p>
 <div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%82%3A%20%D1%86%D0%B8%D1%84%D1%80%D0%B0%20%D0%B8%207%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%2012%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<button type="button" class="lnk" data-edit data-i18n="btn.edit">Изменить состав</button>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A4%D1%83%D0%BA%D1%81%D0%B8%D1%8F%2C%20%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%2C%20%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s80" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-v17" class="card card-buyer rv" data-card="v17" data-occ="vypiska" data-kind="buyer">
+<article id="card-w53" class="card card-photo rv" data-card="w53" data-occ="vypiska" data-age="" data-gal="vypiska-komnata vypiska-komnata-2 vypiska-komnata-3">
 <div class="card-media">
-<img src="assets/photos/vypiska-720.webp" srcset="assets/photos/vypiska-720.webp 720w, assets/photos/vypiska.webp 960w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Комната после выписки: фигуры мишки и облака, белые и голубые шары под потолком" data-i18n-attr="alt:v17.alt">
-</div><div class="card-body">
-<span class="lbl lbl-buyer" data-i18n="lbl.buyer">Фото покупателя</span>
-<h3 class="card-title" data-i18n="v17.t">Выписка: мишка и облако</h3>
-<p class="card-comp" data-i18n="v17.d">Фигуры «мишка» и «облако», шары под потолок, латексные шары и шары хром в бело-голубых тонах</p>
-<div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%3A%20%D0%BC%D0%B8%D1%88%D0%BA%D0%B0%20%D0%B8%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
-</div></div></article>
-<article id="card-vc1" class="card card-calc rv" data-card="vc1" data-occ="vypiska" data-kind="calc" data-price="19400" data-from="1" data-preset="giant_glass:1,latex:6" data-pal="sky">
-<div class="card-media">
-<div class="card-art" data-art="giant_glass:1,latex:6" data-art-pal="sky" data-art-occ="vypiska" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 19 400 ₸</b></span>
-</div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="vc1.t">Выписка с большим шаром</h3>
-<p class="card-comp" data-i18n="vc1.d">Стеклянный гигант с надписью, 6 латексных шаров</p>
-<div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D1%81%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%B8%D0%BC%20%D1%88%D0%B0%D1%80%D0%BE%D0%BC%20-%20%D0%BE%D1%82%C2%A019%C2%A0400%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
-</div></div></article>
-<article id="card-vc2" class="card card-calc rv" data-card="vc2" data-occ="vypiska" data-kind="calc" data-price="10800" data-from="1" data-preset="figure:1,latex:7" data-pal="sky">
-<div class="card-media">
-<div class="card-art" data-art="figure:1,latex:7" data-art-pal="sky" data-art-occ="vypiska" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 10 800 ₸</b></span>
-</div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="vc2.t">Выписка с фигурой</h3>
-<p class="card-comp" data-i18n="vc2.d">Фигура, 7 латексных шаров</p>
-<div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D1%81%20%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BE%D0%B9%20-%20%D0%BE%D1%82%C2%A010%C2%A0800%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
-</div></div></article>
-<article id="card-b35" class="card card-photo rv" data-card="b35" data-occ="birthday" data-kind="photo" data-age="1">
-<div class="card-media">
-<img src="assets/photos/set-foto-imeninnika-720.webp" srcset="assets/photos/set-foto-imeninnika-720.webp 720w, assets/photos/set-foto-imeninnika.webp 1481w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="778" loading="lazy" decoding="async" alt="Большой белый шар с фотографией именинника и надписью Happy Birthday, рядом связка разноцветных шаров" data-i18n-attr="alt:b35.alt">
+<img src="assets/photos/vypiska-komnata-720.webp" srcset="assets/photos/vypiska-komnata-720.webp 720w, assets/photos/vypiska-komnata.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Оформление комнаты на выписку" data-i18n-attr="alt:w53.t">
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="b35.t">Большой шар с фотографией именинника</h3>
-<p class="card-comp" data-i18n="b35.d">Большой шар с фотографией и надписью, связка латексных шаров</p>
+<h3 class="card-title"><button type="button" class="card-open" data-open="w53" data-i18n="w53.t">Оформление комнаты на выписку</button></h3>
+<p class="card-comp" data-i18n="w53.d">Шары под потолок по всей комнате, большой шар с надписью, фигуры «бант» и «облако», шары на пол</p>
 <div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%88%D0%B0%D1%80%20%D1%81%20%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B5%D0%B9%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%B0." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BE%D0%BC%D0%BD%D0%B0%D1%82%D1%8B%20%D0%BD%D0%B0%20%D0%B2%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D1%83." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="w53" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-bc1" class="card card-calc rv" data-card="bc1" data-occ="birthday" data-kind="calc" data-age="1" data-price="14000" data-from="1" data-preset="digit:1,figure:1,latex:5" data-pal="sun" data-setage="2">
+<article id="card-y59" class="card card-photo rv" data-card="y59" data-occ="box" data-age="" data-gal="korobka-tsifra-4 korobka-tsifra-2">
 <div class="card-media">
-<div class="card-art" data-art="digit:1,figure:1,latex:5" data-art-pal="sun" data-art-occ="birthday" data-art-age="2" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 14 000 ₸</b></span>
-</div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="bc1.t">Цифра, фигура и 5 шаров</h3>
-<p class="card-comp" data-i18n="bc1.d">Цифра, фольгированная фигура, 5 латексных шаров</p>
-<div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A6%D0%B8%D1%84%D1%80%D0%B0%2C%20%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%20%D0%B8%205%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%20%D0%BE%D1%82%C2%A014%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
-</div></div></article>
-<article id="card-b39" class="card card-photo rv" data-card="b39" data-occ="birthday" data-kind="photo" data-age="2">
-<div class="card-media">
-<img src="assets/photos/set-mashinka-720.webp" srcset="assets/photos/set-mashinka-720.webp 720w, assets/photos/set-mashinka.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Фигура в виде красной гоночной машины и связка латексных шаров" data-i18n-attr="alt:b39.alt">
+<img src="assets/photos/korobka-tsifra-4-720.webp" srcset="assets/photos/korobka-tsifra-4-720.webp 720w, assets/photos/korobka-tsifra-4.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с цифрой и шарами под потолок" data-i18n-attr="alt:y59.t">
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="b39.t">Сет с гоночной машиной</h3>
-<p class="card-comp" data-i18n="b39.d">Фигура «гоночная машина», связка латексных шаров</p>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y59" data-i18n="y59.t">Коробка с цифрой и шарами под потолок</button></h3>
+<p class="card-comp" data-i18n="y59.d">Коробка с надписью, цифра, шары под потолок. Цвета на выбор</p>
 <div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B3%D0%BE%D0%BD%D0%BE%D1%87%D0%BD%D0%BE%D0%B9%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9%20%D0%B8%20%D1%88%D0%B0%D1%80%D0%B0%D0%BC%D0%B8%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y59" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-b41" class="card card-photo rv" data-card="b41" data-occ="birthday" data-kind="photo" data-age="2">
+<article id="card-n71" class="card card-photo rv" data-card="n71" data-occ="birthday" data-age="1 2" data-gal="set-zveryata">
 <div class="card-media">
-<img src="assets/photos/set-supergeroy-720.webp" srcset="assets/photos/set-supergeroy-720.webp 720w, assets/photos/set-supergeroy.webp 1446w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="797" loading="lazy" decoding="async" alt="Фигура супергероя, красные шары в горошек и голубые шары" data-i18n-attr="alt:b41.alt">
+<img src="assets/photos/set-zveryata-720.webp" srcset="assets/photos/set-zveryata-720.webp 720w, assets/photos/set-zveryata.webp 1199w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="961" loading="lazy" decoding="async" alt="Сет с фермерскими зверятами" data-i18n-attr="alt:n71.t">
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="b41.t">Сет с супергероем</h3>
-<p class="card-comp" data-i18n="b41.d">Фигура «супергерой», красные шары в горошек и голубые шары</p>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n71" data-i18n="n71.t">Сет с фермерскими зверятами</button></h3>
+<p class="card-comp" data-i18n="n71.d">Фигуры «корова», «щенок» и «солнце», шар с именем, две связки латексных шаров</p>
 <div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%81%D1%83%D0%BF%D0%B5%D1%80%D0%B3%D0%B5%D1%80%D0%BE%D0%B5%D0%BC." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%84%D0%B5%D1%80%D0%BC%D0%B5%D1%80%D1%81%D0%BA%D0%B8%D0%BC%D0%B8%20%D0%B7%D0%B2%D0%B5%D1%80%D1%8F%D1%82%D0%B0%D0%BC%D0%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n71" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-bc2" class="card card-calc rv" data-card="bc2" data-occ="birthday" data-kind="calc" data-age="2" data-price="19300" data-from="1" data-preset="digit:1,figure:1,latex:9,foil:1" data-pal="sun" data-setage="7">
+<article id="card-dhlop" class="card card-photo rv" data-card="dhlop" data-occ="dop" data-age="" data-price="1300" data-unit="popper" data-gal="hlopushki">
 <div class="card-media">
-<div class="card-art" data-art="digit:1,figure:1,latex:9,foil:1" data-art-pal="sun" data-art-occ="birthday" data-art-age="7" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 19 300 ₸</b></span>
+<img src="assets/photos/hlopushki-720.webp" srcset="assets/photos/hlopushki-720.webp 720w, assets/photos/hlopushki.webp 1175w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Хлопушка" data-i18n-attr="alt:dhlop.t">
+<span class="ptag"><b data-ptag>1 300 ₸</b></span>
 </div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="bc2.t">Цифра, фигура и шары</h3>
-<p class="card-comp" data-i18n="bc2.d">Цифра, фигура, 9 латексных шаров, 1 фольгированный шар</p>
+<span class="lbl lbl-dop" data-i18n="lbl.dop">Дополнение</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="dhlop" data-i18n="dhlop.t">Хлопушка</button></h3>
+<p class="card-comp" data-i18n="dhlop.d">Рисунок на выбор: купюры, розовая, чёрная, розовое золото, серебро</p>
 <div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A6%D0%B8%D1%84%D1%80%D0%B0%2C%20%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%B0%20%D0%B8%20%D1%88%D0%B0%D1%80%D1%8B%20-%20%D0%BE%D1%82%C2%A019%C2%A0300%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A5%D0%BB%D0%BE%D0%BF%D1%83%D1%88%D0%BA%D0%B0%20-%201%C2%A0300%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="dhlop" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-b33" class="card card-photo rv" data-card="b33" data-occ="birthday" data-kind="photo" data-age="3">
+<article id="card-b33" class="card card-photo rv" data-card="b33" data-gal="set-dofamin" data-occ="birthday" data-kind="photo" data-age="3">
 <div class="card-media">
 <img src="assets/photos/set-dofamin-720.webp" srcset="assets/photos/set-dofamin-720.webp 720w, assets/photos/set-dofamin.webp 1200w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Оранжевые, жёлтые и красные шары под потолком на фигурных лентах, фигура в виде куска пиццы" data-i18n-attr="alt:b33.alt">
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="b33.t">Яркий сет с фигурными лентами</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="b33" data-i18n="b33.t">Яркий сет с фигурными лентами</button></h3>
 <p class="card-comp" data-i18n="b33.d">Шары под потолок на фигурных лентах, фигура «пицца», латексные шары</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%AF%D1%80%D0%BA%D0%B8%D0%B9%20%D1%81%D0%B5%D1%82%20%D1%81%20%D1%84%D0%B8%D0%B3%D1%83%D1%80%D0%BD%D1%8B%D0%BC%D0%B8%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B0%D0%BC%D0%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<button type="button" class="lnk" data-open="b33" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-bc3" class="card card-calc rv" data-card="bc3" data-occ="birthday" data-kind="calc" data-age="3" data-price="19000" data-from="1" data-preset="digit:2,latex:10" data-pal="lilac" data-setage="15">
+<article id="card-n34" class="card card-photo rv" data-card="n34" data-occ="birthday" data-age="2" data-gal="set-taksa-8">
 <div class="card-media">
-<div class="card-art" data-art="digit:2,latex:10" data-art-pal="lilac" data-art-occ="birthday" data-art-age="15" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 19 000 ₸</b></span>
+<img src="assets/photos/set-taksa-8-720.webp" srcset="assets/photos/set-taksa-8-720.webp 720w, assets/photos/set-taksa-8.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с таксой и цифрой" data-i18n-attr="alt:n34.t">
 </div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="bc3.t">Две цифры и 10 шаров</h3>
-<p class="card-comp" data-i18n="bc3.d">2 цифры, 10 латексных шаров</p>
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n34" data-i18n="n34.t">Сет с таксой и цифрой</button></h3>
+<p class="card-comp" data-i18n="n34.d">Фигура «такса», оранжевая цифра, шары под потолок на фигурных лентах</p>
 <div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%94%D0%B2%D0%B5%20%D1%86%D0%B8%D1%84%D1%80%D1%8B%20%D0%B8%2010%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%20%D0%BE%D1%82%C2%A019%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%82%D0%B0%D0%BA%D1%81%D0%BE%D0%B9%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n34" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-bc4" class="card card-calc rv" data-card="bc4" data-occ="birthday" data-kind="calc" data-age="4" data-price="19450" data-from="1" data-preset="digit:2,latex:7,chrome:3" data-pal="noir" data-setage="25">
+<article id="card-s73" class="card card-photo rv" data-card="s73" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-73">
 <div class="card-media">
-<div class="card-art" data-art="digit:2,latex:7,chrome:3" data-art-pal="noir" data-art-occ="birthday" data-art-age="25" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 19 450 ₸</b></span>
+<img src="assets/photos/set-9490-73-720.webp" srcset="assets/photos/set-9490-73-720.webp 720w, assets/photos/set-9490-73.webp 1185w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="972" loading="lazy" decoding="async" alt="Сет «Чёрный и серебро»" data-i18n-attr="alt:s73.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
 </div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="bc4.t">Две цифры, латекс и хром</h3>
-<p class="card-comp" data-i18n="bc4.d">2 цифры, 7 латексных шаров, 3 шара хром</p>
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s73" data-i18n="s73.t">Сет «Чёрный и серебро»</button></h3>
+<p class="card-comp" data-i18n="s73.d">Фольгированная звезда с надписью, связка латексных шаров</p>
 <div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%94%D0%B2%D0%B5%20%D1%86%D0%B8%D1%84%D1%80%D1%8B%2C%20%D0%BB%D0%B0%D1%82%D0%B5%D0%BA%D1%81%20%D0%B8%20%D1%85%D1%80%D0%BE%D0%BC%20-%20%D0%BE%D1%82%C2%A019%C2%A0450%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%20%D0%B8%20%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s73" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-g21" class="card card-buyer rv" data-card="g21" data-occ="gender" data-kind="buyer">
+<article id="card-g21" class="card card-buyer rv" data-card="g21" data-gal="gender-pati" data-occ="gender" data-kind="buyer">
 <div class="card-media">
 <img src="assets/photos/gender-pati-720.webp" srcset="assets/photos/gender-pati-720.webp 719w, assets/photos/gender-pati.webp 960w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="719" height="960" loading="lazy" decoding="async" alt="Большой шар с надписью Boy or Girl, по бокам голубые и розовые шары" data-i18n-attr="alt:g21.alt">
 </div><div class="card-body">
 <span class="lbl lbl-buyer" data-i18n="lbl.buyer">Фото покупателя</span>
-<h3 class="card-title" data-i18n="g21.t">Шар Boy or Girl</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="g21" data-i18n="g21.t">Шар Boy or Girl</button></h3>
 <p class="card-comp" data-i18n="g21.d">Большой шар с надписью, голубые и розовые латексные шары</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A8%D0%B0%D1%80%20Boy%20or%20Girl." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<button type="button" class="lnk" data-open="g21" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-gc1" class="card card-calc rv" data-card="gc1" data-occ="gender" data-kind="calc" data-price="18400" data-from="1" data-preset="gender:1,latex:6" data-pal="gender">
+<article id="card-y30" class="card card-photo rv" data-card="y30" data-occ="box" data-age="" data-gal="korobka-fontan-rozovaya korobka-fontan-sinyaya korobka-fontan-zelenaya">
 <div class="card-media">
-<div class="card-art" data-art="gender:1,latex:6" data-art-pal="gender" data-art-occ="gender" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 18 400 ₸</b></span>
+<img src="assets/photos/korobka-fontan-rozovaya-720.webp" srcset="assets/photos/korobka-fontan-rozovaya-720.webp 720w, assets/photos/korobka-fontan-rozovaya.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с фонтаном шаров хром" data-i18n-attr="alt:y30.t">
 </div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="gc1.t">Гендер пати: большой шар и 6 шаров</h3>
-<p class="card-comp" data-i18n="gc1.d">Шар Gender party, 3 голубых и 3 розовых латексных шара</p>
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y30" data-i18n="y30.t">Коробка с фонтаном шаров хром</button></h3>
+<p class="card-comp" data-i18n="y30.d">Коробка с надписью и лентой, фонтан из мини-шаров. Цвета на выбор</p>
 <div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%93%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%20%D0%BF%D0%B0%D1%82%D0%B8%3A%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%88%D0%B0%D1%80%20%D0%B8%206%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20-%20%D0%BE%D1%82%C2%A018%C2%A0400%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D1%84%D0%BE%D0%BD%D1%82%D0%B0%D0%BD%D0%BE%D0%BC%20%D1%88%D0%B0%D1%80%D0%BE%D0%B2%20%D1%85%D1%80%D0%BE%D0%BC." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y30" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-hc1" class="card card-calc rv" data-card="hc1" data-occ="hen" data-kind="calc" data-price="20300" data-from="1" data-preset="hen:1,chrome:6" data-pal="rose">
+<article id="card-n66" class="card card-photo rv" data-card="n66" data-occ="birthday" data-age="2" data-gal="set-babochka-6">
 <div class="card-media">
-<div class="card-art" data-art="hen:1,chrome:6" data-art-pal="rose" data-art-occ="hen" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 20 300 ₸</b></span>
+<img src="assets/photos/set-babochka-6-720.webp" srcset="assets/photos/set-babochka-6-720.webp 720w, assets/photos/set-babochka-6.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с бабочкой и цифрой" data-i18n-attr="alt:n66.t">
 </div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="hc1.t">Hen party: шар с надписью и хром</h3>
-<p class="card-comp" data-i18n="hc1.d">Шар Hen party с надписью, 6 шаров хром</p>
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n66" data-i18n="n66.t">Сет с бабочкой и цифрой</button></h3>
+<p class="card-comp" data-i18n="n66.d">Фигура «бабочка», розовая цифра, шары под потолок</p>
 <div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20Hen%20party%3A%20%D1%88%D0%B0%D1%80%20%D1%81%20%D0%BD%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C%D1%8E%20%D0%B8%20%D1%85%D1%80%D0%BE%D0%BC%20-%20%D0%BE%D1%82%C2%A020%C2%A0300%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B1%D0%B0%D0%B1%D0%BE%D1%87%D0%BA%D0%BE%D0%B9%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n66" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-hc2" class="card card-calc rv" data-card="hc2" data-occ="hen" data-kind="calc" data-price="24500" data-from="1" data-preset="hen:1,ceil_satin:10" data-pal="rose">
+<article id="card-b35" class="card card-photo rv" data-card="b35" data-gal="set-foto-imeninnika set-foto-imeninnika-2 set-foto-imeninnika-3" data-occ="birthday" data-kind="photo" data-age="1">
 <div class="card-media">
-<div class="card-art" data-art="hen:1,ceil_satin:10" data-art-pal="rose" data-art-occ="hen" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>от 24 500 ₸</b></span>
+<img src="assets/photos/set-foto-imeninnika-720.webp" srcset="assets/photos/set-foto-imeninnika-720.webp 720w, assets/photos/set-foto-imeninnika.webp 1481w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="778" loading="lazy" decoding="async" alt="Большой белый шар с фотографией именинника и надписью Happy Birthday, рядом связка разноцветных шаров" data-i18n-attr="alt:b35.alt">
 </div><div class="card-body">
-<span class="lbl lbl-calc" data-i18n="lbl.calc">Расчёт по прайсу</span>
-<h3 class="card-title" data-i18n="hc2.t">Hen party: потолок на атласной ленте</h3>
-<p class="card-comp" data-i18n="hc2.d">Шар Hen party с надписью, 10 шаров под потолок на атласной ленте</p>
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="b35" data-i18n="b35.t">Большой шар с фотографией именинника</button></h3>
+<p class="card-comp" data-i18n="b35.d">Большой шар с фотографией и надписью, связка латексных шаров</p>
 <div class="card-act">
-<button type="button" class="btn btn-y" data-edit><span data-i18n="btn.edit">Изменить состав</span></button>
-<a class="lnk lnk-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20Hen%20party%3A%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA%20%D0%BD%D0%B0%20%D0%B0%D1%82%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D0%B9%20%D0%BB%D0%B5%D0%BD%D1%82%D0%B5%20-%20%D0%BE%D1%82%C2%A024%C2%A0500%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.send">Отправить в WhatsApp</span></a>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%88%D0%B0%D1%80%20%D1%81%20%D1%84%D0%BE%D1%82%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D0%B5%D0%B9%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8%D0%BD%D0%BD%D0%B8%D0%BA%D0%B0." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="b35" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-x40" class="card card-photo rv" data-card="x40" data-occ="box" data-kind="photo">
+<article id="card-s76" class="card card-photo rv" data-card="s76" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-76">
+<div class="card-media">
+<img src="assets/photos/set-9490-76-720.webp" srcset="assets/photos/set-9490-76-720.webp 720w, assets/photos/set-9490-76.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Фиолетовый, серебро, чёрный»" data-i18n-attr="alt:s76.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s76" data-i18n="s76.t">Сет «Фиолетовый, серебро, чёрный»</button></h3>
+<p class="card-comp" data-i18n="s76.d">Фольгированная звезда с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A4%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%2C%20%D1%81%D0%B5%D1%80%D0%B5%D0%B1%D1%80%D0%BE%2C%20%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s76" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-w67" class="card card-photo rv" data-card="w67" data-occ="vypiska" data-age="" data-gal="vypiska-oblako">
+<div class="card-media">
+<img src="assets/photos/vypiska-oblako-720.webp" srcset="assets/photos/vypiska-oblako-720.webp 720w, assets/photos/vypiska-oblako.webp 900w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="1280" loading="lazy" decoding="async" alt="Выписка с облаком" data-i18n-attr="alt:w67.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="w67" data-i18n="w67.t">Выписка с облаком</button></h3>
+<p class="card-comp" data-i18n="w67.d">Фигура «облако», большой синий шар с надписью, две связки латексных шаров и шаров хром</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%92%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B0%20%D1%81%20%D0%BE%D0%B1%D0%BB%D0%B0%D0%BA%D0%BE%D0%BC." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="w67" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-y47" class="card card-photo rv" data-card="y47" data-occ="box" data-age="" data-gal="korobka-shar-dochenka">
+<div class="card-media">
+<img src="assets/photos/korobka-shar-dochenka-720.webp" srcset="assets/photos/korobka-shar-dochenka-720.webp 720w, assets/photos/korobka-shar-dochenka.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка и большой шар с надписью" data-i18n-attr="alt:y47.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y47" data-i18n="y47.t">Коробка и большой шар с надписью</button></h3>
+<p class="card-comp" data-i18n="y47.d">Коробка с надписью и сердцами, большой шар с надписью, розовые шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D0%B8%20%D0%B1%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%88%D0%B0%D1%80%20%D1%81%20%D0%BD%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C%D1%8E." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y47" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n39" class="card card-photo rv" data-card="n39" data-occ="birthday" data-age="2" data-gal="set-bant-9">
+<div class="card-media">
+<img src="assets/photos/set-bant-9-720.webp" srcset="assets/photos/set-bant-9-720.webp 720w, assets/photos/set-bant-9.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с бантом и цифрой" data-i18n-attr="alt:n39.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n39" data-i18n="n39.t">Сет с бантом и цифрой</button></h3>
+<p class="card-comp" data-i18n="n39.d">Фигура «бант», розовая цифра, шары под потолок на волнистых лентах</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B1%D0%B0%D0%BD%D1%82%D0%BE%D0%BC%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n39" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-dsvech" class="card card-photo rv" data-card="dsvech" data-occ="dop" data-age="" data-price="500" data-unit="candle" data-gal="svechi-zoloto svechi-serebro">
+<div class="card-media">
+<img src="assets/photos/svechi-zoloto-720.webp" srcset="assets/photos/svechi-zoloto-720.webp 720w, assets/photos/svechi-zoloto.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Свеча-цифра для торта" data-i18n-attr="alt:dsvech.t">
+<span class="ptag"><b data-ptag>500 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-dop" data-i18n="lbl.dop">Дополнение</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="dsvech" data-i18n="dsvech.t">Свеча-цифра для торта</button></h3>
+<p class="card-comp" data-i18n="dsvech.d">Цифры от 0 до 9, цвет золото или серебро</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B2%D0%B5%D1%87%D0%B0-%D1%86%D0%B8%D1%84%D1%80%D0%B0%20%D0%B4%D0%BB%D1%8F%20%D1%82%D0%BE%D1%80%D1%82%D0%B0%20-%20500%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="dsvech" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n19" class="card card-photo rv" data-card="n19" data-occ="birthday" data-age="2" data-gal="set-geroini-6 set-geroini-6-2">
+<div class="card-media">
+<img src="assets/photos/set-geroini-6-720.webp" srcset="assets/photos/set-geroini-6-720.webp 720w, assets/photos/set-geroini-6.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с героинями и цифрой" data-i18n-attr="alt:n19.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n19" data-i18n="n19.t">Сет с героинями и цифрой</button></h3>
+<p class="card-comp" data-i18n="n19.d">3 фигуры персонажей, цифра, сиреневые и белые латексные шары</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B3%D0%B5%D1%80%D0%BE%D0%B8%D0%BD%D1%8F%D0%BC%D0%B8%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n19" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s83" class="card card-photo rv" data-card="s83" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-83">
+<div class="card-media">
+<img src="assets/photos/set-9490-83-720.webp" srcset="assets/photos/set-9490-83-720.webp 720w, assets/photos/set-9490-83.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Фуксия, белый, чёрный»" data-i18n-attr="alt:s83.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s83" data-i18n="s83.t">Сет «Фуксия, белый, чёрный»</button></h3>
+<p class="card-comp" data-i18n="s83.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A4%D1%83%D0%BA%D1%81%D0%B8%D1%8F%2C%20%D0%B1%D0%B5%D0%BB%D1%8B%D0%B9%2C%20%D1%87%D1%91%D1%80%D0%BD%D1%8B%D0%B9%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s83" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-g50" class="card card-photo rv" data-card="g50" data-occ="gender" data-age="" data-gal="gender-belyy">
+<div class="card-media">
+<img src="assets/photos/gender-belyy-720.webp" srcset="assets/photos/gender-belyy-720.webp 720w, assets/photos/gender-belyy.webp 1199w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="961" loading="lazy" decoding="async" alt="Гендер пати в белом цвете" data-i18n-attr="alt:g50.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="g50" data-i18n="g50.t">Гендер пати в белом цвете</button></h3>
+<p class="card-comp" data-i18n="g50.d">Большой белый шар с надписью и датой, две связки белых шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%93%D0%B5%D0%BD%D0%B4%D0%B5%D1%80%20%D0%BF%D0%B0%D1%82%D0%B8%20%D0%B2%20%D0%B1%D0%B5%D0%BB%D0%BE%D0%BC%20%D1%86%D0%B2%D0%B5%D1%82%D0%B5." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="g50" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-x40" class="card card-photo rv" data-card="x40" data-gal="korobka-fontany" data-occ="box" data-kind="photo">
 <div class="card-media">
 <img src="assets/photos/korobka-fontany-720.webp" srcset="assets/photos/korobka-fontany-720.webp 720w, assets/photos/korobka-fontany.webp 1200w" sizes="(min-width:1100px) 23vw, (min-width:700px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Открытая коробка-сюрприз с надписью «С Днём рождения», над ней шары под потолком, рядом фонтан из шаров" data-i18n-attr="alt:x40.alt">
 </div><div class="card-body">
 <span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
-<h3 class="card-title" data-i18n="x40.t">Коробка-сюрприз с шарами под потолок</h3>
+<h3 class="card-title"><button type="button" class="card-open" data-open="x40" data-i18n="x40.t">Коробка-сюрприз с шарами под потолок</button></h3>
 <p class="card-comp" data-i18n="x40.d">Коробка с надписью, шары под потолок, фонтан из латексных шаров, фигура «такса»</p>
 <div class="card-act">
 <a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0-%D1%81%D1%8E%D1%80%D0%BF%D1%80%D0%B8%D0%B7%20%D1%81%20%D1%88%D0%B0%D1%80%D0%B0%D0%BC%D0%B8%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<button type="button" class="lnk" data-open="x40" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-xcar" class="card card-draw rv" data-card="xcar" data-occ="box" data-kind="draw" data-price="14000" data-pal="sun">
+<article id="card-n72" class="card card-photo rv" data-card="n72" data-occ="birthday" data-age="1 2" data-gal="set-mishka-rozovyy">
 <div class="card-media">
-<div class="card-art" data-art="box_60:1,latex:5" data-art-pal="sun" data-art-occ="box" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>14 000 ₸</b></span>
+<img src="assets/photos/set-mishka-rozovyy-720.webp" srcset="assets/photos/set-mishka-rozovyy-720.webp 720w, assets/photos/set-mishka-rozovyy.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Мишка и розовые шары" data-i18n-attr="alt:n72.t">
 </div><div class="card-body">
-<span class="lbl lbl-draw" data-i18n="lbl.draw">Рисунок состава</span>
-<h3 class="card-title" data-i18n="xcar.t">Коробка с машинкой на радиоуправлении</h3>
-<p class="card-comp" data-i18n="xcar.d">Коробка, 5 мини-шаров, музыкальная машинка на радиоуправлении, светящиеся колёса</p>
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n72" data-i18n="n72.t">Мишка и розовые шары</button></h3>
+<p class="card-comp" data-i18n="n72.d">Фигура «мишка», связка розовых латексных шаров</p>
 <div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%BA%D0%BE%D0%B9%20%D0%BD%D0%B0%20%D1%80%D0%B0%D0%B4%D0%B8%D0%BE%D1%83%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B8%20-%2014%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9C%D0%B8%D1%88%D0%BA%D0%B0%20%D0%B8%20%D1%80%D0%BE%D0%B7%D0%BE%D0%B2%D1%8B%D0%B5%20%D1%88%D0%B0%D1%80%D1%8B." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n72" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
-<article id="card-xdoll" class="card card-draw rv" data-card="xdoll" data-occ="box" data-kind="draw" data-price="16500" data-pal="rose">
+<article id="card-dpin" class="card card-photo rv" data-card="dpin" data-occ="dop" data-age="" data-price="3000" data-unit="banner_p" data-gal="nadpis-pinterest">
 <div class="card-media">
-<div class="card-art" data-art="box_40:1,latex:10" data-art-pal="rose" data-art-occ="box" data-art-age="0" aria-hidden="true"></div>
-<span class="ptag"><b data-ptag>16 500 ₸</b></span>
+<img src="assets/photos/nadpis-pinterest-720.webp" srcset="assets/photos/nadpis-pinterest-720.webp 720w, assets/photos/nadpis-pinterest.webp 1134w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="1016" loading="lazy" decoding="async" alt="Надпись «Пинтерест» на стену" data-i18n-attr="alt:dpin.t">
+<span class="ptag"><b data-ptag>3 000 ₸</b></span>
 </div><div class="card-body">
-<span class="lbl lbl-draw" data-i18n="lbl.draw">Рисунок состава</span>
-<h3 class="card-title" data-i18n="xdoll.t">Коробка с музыкальными куклами</h3>
-<p class="card-comp" data-i18n="xdoll.d">Коробка 40x40, 10 мини-шаров, музыкальные куклы 32 см</p>
+<span class="lbl lbl-dop" data-i18n="lbl.dop">Дополнение</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="dpin" data-i18n="dpin.t">Надпись «Пинтерест» на стену</button></h3>
+<p class="card-comp" data-i18n="dpin.d">Надпись Happy Birthday из букв с разными рисунками</p>
 <div class="card-act">
-<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D0%BC%D1%83%D0%B7%D1%8B%D0%BA%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%BC%D0%B8%20%D0%BA%D1%83%D0%BA%D0%BB%D0%B0%D0%BC%D0%B8%20-%2016%C2%A0500%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
-<span class="lnk lnk-ph" aria-hidden="true"></span>
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%9D%D0%B0%D0%B4%D0%BF%D0%B8%D1%81%D1%8C%20%C2%AB%D0%9F%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%82%C2%BB%20%D0%BD%D0%B0%20%D1%81%D1%82%D0%B5%D0%BD%D1%83%20-%203%C2%A0000%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="dpin" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n3" class="card card-photo rv" data-card="n3" data-occ="birthday" data-age="2 3" data-gal="set-igra-16">
+<div class="card-media">
+<img src="assets/photos/set-igra-16-720.webp" srcset="assets/photos/set-igra-16-720.webp 720w, assets/photos/set-igra-16.webp 1199w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="961" loading="lazy" decoding="async" alt="Сет с игровым персонажем и цифрами" data-i18n-attr="alt:n3.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n3" data-i18n="n3.t">Сет с игровым персонажем и цифрами</button></h3>
+<p class="card-comp" data-i18n="n3.d">Фигура игрового персонажа, куб, 2 серебряные цифры, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%BC%20%D0%BF%D0%B5%D1%80%D1%81%D0%BE%D0%BD%D0%B0%D0%B6%D0%B5%D0%BC%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%B0%D0%BC%D0%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n3" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s77" class="card card-photo rv" data-card="s77" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-77">
+<div class="card-media">
+<img src="assets/photos/set-9490-77-720.webp" srcset="assets/photos/set-9490-77-720.webp 720w, assets/photos/set-9490-77.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Фиолетовый с конфетти»" data-i18n-attr="alt:s77.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s77" data-i18n="s77.t">Сет «Фиолетовый с конфетти»</button></h3>
+<p class="card-comp" data-i18n="s77.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A4%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D1%8B%D0%B9%20%D1%81%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%82%D1%82%D0%B8%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s77" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-w26" class="card card-photo rv" data-card="w26" data-occ="vypiska" data-age="" data-gal="sorok-dney-mishka">
+<div class="card-media">
+<img src="assets/photos/sorok-dney-mishka-720.webp" srcset="assets/photos/sorok-dney-mishka-720.webp 720w, assets/photos/sorok-dney-mishka.webp 1198w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="962" loading="lazy" decoding="async" alt="Сет с мишкой на 40 дней малыша" data-i18n-attr="alt:w26.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="w26" data-i18n="w26.t">Сет с мишкой на 40 дней малыша</button></h3>
+<p class="card-comp" data-i18n="w26.d">Фигура «мишка», большой шар с надписью, две связки голубых и белых шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%BC%D0%B8%D1%88%D0%BA%D0%BE%D0%B9%20%D0%BD%D0%B0%2040%20%D0%B4%D0%BD%D0%B5%D0%B9%20%D0%BC%D0%B0%D0%BB%D1%8B%D1%88%D0%B0." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="w26" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-y56" class="card card-photo rv" data-card="y56" data-occ="box" data-age="" data-gal="korobka-potolok-sirenevaya korobka-potolok-yarkaya">
+<div class="card-media">
+<img src="assets/photos/korobka-potolok-sirenevaya-720.webp" srcset="assets/photos/korobka-potolok-sirenevaya-720.webp 720w, assets/photos/korobka-potolok-sirenevaya.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Коробка с шарами под потолок" data-i18n-attr="alt:y56.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="y56" data-i18n="y56.t">Коробка с шарами под потолок</button></h3>
+<p class="card-comp" data-i18n="y56.d">Коробка с надписью и лентой, шары под потолок. Цвета на выбор</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%80%D0%BE%D0%B1%D0%BA%D0%B0%20%D1%81%20%D1%88%D0%B0%D1%80%D0%B0%D0%BC%D0%B8%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="y56" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n46" class="card card-photo rv" data-card="n46" data-occ="birthday" data-age="3" data-gal="set-zvezda-16">
+<div class="card-media">
+<img src="assets/photos/set-zvezda-16-720.webp" srcset="assets/photos/set-zvezda-16-720.webp 720w, assets/photos/set-zvezda-16.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет со звездой и цифрами" data-i18n-attr="alt:n46.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n46" data-i18n="n46.t">Сет со звездой и цифрами</button></h3>
+<p class="card-comp" data-i18n="n46.d">Камуфляжная звезда, 2 серебряные цифры, тёмно-зелёные латексные шары</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%D0%BE%20%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%BE%D0%B9%20%D0%B8%20%D1%86%D0%B8%D1%84%D1%80%D0%B0%D0%BC%D0%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n46" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-dfot" class="card card-photo rv" data-card="dfot" data-occ="dop" data-age="" data-price="1200" data-unit="ceil_photo" data-gal="shar-s-foto shar-s-foto-2">
+<div class="card-media">
+<img src="assets/photos/shar-s-foto-720.webp" srcset="assets/photos/shar-s-foto-720.webp 720w, assets/photos/shar-s-foto.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Шар под потолок с фото" data-i18n-attr="alt:dfot.t">
+<span class="ptag"><b data-ptag>1 200 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-dop" data-i18n="lbl.dop">Дополнение</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="dfot" data-i18n="dfot.t">Шар под потолок с фото</button></h3>
+<p class="card-comp" data-i18n="dfot.d">Шар на атласной ленте с вашей фотографией</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A8%D0%B0%D1%80%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA%20%D1%81%20%D1%84%D0%BE%D1%82%D0%BE%20-%201%C2%A0200%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="dfot" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n15" class="card card-photo rv" data-card="n15" data-occ="birthday" data-age="2 3" data-gal="set-kot-dzhoystik set-kot-dzhoystik-2">
+<div class="card-media">
+<img src="assets/photos/set-kot-dzhoystik-720.webp" srcset="assets/photos/set-kot-dzhoystik-720.webp 720w, assets/photos/set-kot-dzhoystik.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="844" loading="lazy" decoding="async" alt="Кот и джойстик" data-i18n-attr="alt:n15.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n15" data-i18n="n15.t">Кот и джойстик</button></h3>
+<p class="card-comp" data-i18n="n15.d">Фигура «кот в колпаке», фигура «джойстик»</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D0%BE%D1%82%20%D0%B8%20%D0%B4%D0%B6%D0%BE%D0%B9%D1%81%D1%82%D0%B8%D0%BA." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n15" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-s78" class="card card-photo rv" data-card="s78" data-occ="birthday akcii" data-age="3 4" data-price="9490" data-gift="1" data-gal="set-9490-78">
+<div class="card-media">
+<img src="assets/photos/set-9490-78-720.webp" srcset="assets/photos/set-9490-78-720.webp 720w, assets/photos/set-9490-78.webp 1184w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="973" loading="lazy" decoding="async" alt="Сет «Чёрный с конфетти»" data-i18n-attr="alt:s78.t">
+<span class="ptag"><b data-ptag>9 490 ₸</b></span>
+</div><div class="card-body">
+<span class="lbl lbl-akcii" data-i18n="lbl.akcii">Акция</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="s78" data-i18n="s78.t">Сет «Чёрный с конфетти»</button></h3>
+<p class="card-comp" data-i18n="s78.d">Фольгированное сердце с надписью, связка латексных шаров</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%3A%20%D0%A1%D0%B5%D1%82%20%C2%AB%D0%A7%D1%91%D1%80%D0%BD%D1%8B%D0%B9%20%D1%81%20%D0%BA%D0%BE%D0%BD%D1%84%D0%B5%D1%82%D1%82%D0%B8%C2%BB%20-%209%C2%A0490%C2%A0%E2%82%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.order">Заказать в WhatsApp</span></a>
+<button type="button" class="lnk" data-open="s78" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n45" class="card card-photo rv" data-card="n45" data-occ="birthday" data-age="3 4" data-gal="oformlenie-gostinoy-17 oformlenie-gostinoy-17-2">
+<div class="card-media">
+<img src="assets/photos/oformlenie-gostinoy-17-720.webp" srcset="assets/photos/oformlenie-gostinoy-17-720.webp 720w, assets/photos/oformlenie-gostinoy-17.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Оформление гостиной с бантом" data-i18n-attr="alt:n45.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n45" data-i18n="n45.t">Оформление гостиной с бантом</button></h3>
+<p class="card-comp" data-i18n="n45.d">Надпись Happy Birthday на стену, фигура «бант» с именем, шары под потолок, связки с сердцами</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9E%D1%84%D0%BE%D1%80%D0%BC%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5%20%D0%B3%D0%BE%D1%81%D1%82%D0%B8%D0%BD%D0%BE%D0%B9%20%D1%81%20%D0%B1%D0%B0%D0%BD%D1%82%D0%BE%D0%BC." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n45" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n49" class="card card-photo rv" data-card="n49" data-occ="birthday" data-age="4" data-gal="oformlenie-bant-25">
+<div class="card-media">
+<img src="assets/photos/oformlenie-bant-25-720.webp" srcset="assets/photos/oformlenie-bant-25-720.webp 720w, assets/photos/oformlenie-bant-25.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Бант с именем и шары под потолок" data-i18n-attr="alt:n49.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n49" data-i18n="n49.t">Бант с именем и шары под потолок</button></h3>
+<p class="card-comp" data-i18n="n49.d">Фигура «бант» с именем и возрастом, шары под потолок, сердца. Цветы - на фото для примера</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%91%D0%B0%D0%BD%D1%82%20%D1%81%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BC%20%D0%B8%20%D1%88%D0%B0%D1%80%D1%8B%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n49" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n14" class="card card-photo rv" data-card="n14" data-occ="birthday" data-age="4" data-gal="serdtse-potolok">
+<div class="card-media">
+<img src="assets/photos/serdtse-potolok-720.webp" srcset="assets/photos/serdtse-potolok-720.webp 720w, assets/photos/serdtse-potolok.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Красное сердце и шары под потолок" data-i18n-attr="alt:n14.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n14" data-i18n="n14.t">Красное сердце и шары под потолок</button></h3>
+<p class="card-comp" data-i18n="n14.d">Большое красное сердце, белые шары под потолок с красными бантиками и лентами</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%BE%D0%B5%20%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B5%20%D0%B8%20%D1%88%D0%B0%D1%80%D1%8B%20%D0%BF%D0%BE%D0%B4%20%D0%BF%D0%BE%D1%82%D0%BE%D0%BB%D0%BE%D0%BA." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n14" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n36" class="card card-photo rv" data-card="n36" data-occ="birthday" data-age="3 4" data-gal="set-serdtsa">
+<div class="card-media">
+<img src="assets/photos/set-serdtsa-720.webp" srcset="assets/photos/set-serdtsa-720.webp 720w, assets/photos/set-serdtsa.webp 1199w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="961" loading="lazy" decoding="async" alt="Сет с сердцами" data-i18n-attr="alt:n36.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n36" data-i18n="n36.t">Сет с сердцами</button></h3>
+<p class="card-comp" data-i18n="n36.d">Большое розовое сердце с надписью, связка красных фольгированных сердец</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B0%D0%BC%D0%B8." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n36" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n32" class="card card-photo rv" data-card="n32" data-occ="birthday" data-age="4" data-gal="set-dlya-muzha set-dlya-muzha-2">
+<div class="card-media">
+<img src="assets/photos/set-dlya-muzha-720.webp" srcset="assets/photos/set-dlya-muzha-720.webp 720w, assets/photos/set-dlya-muzha.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет для мужа" data-i18n-attr="alt:n32.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n32" data-i18n="n32.t">Сет для мужа</button></h3>
+<p class="card-comp" data-i18n="n32.d">Белое сердце с надписью, синие шары и шары хром под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D0%B4%D0%BB%D1%8F%20%D0%BC%D1%83%D0%B6%D0%B0." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n32" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n33" class="card card-photo rv" data-card="n33" data-occ="birthday" data-age="4" data-gal="set-dollary">
+<div class="card-media">
+<img src="assets/photos/set-dollary-720.webp" srcset="assets/photos/set-dollary-720.webp 720w, assets/photos/set-dollary.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Сет с пожеланием и купюрой" data-i18n-attr="alt:n33.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n33" data-i18n="n33.t">Сет с пожеланием и купюрой</button></h3>
+<p class="card-comp" data-i18n="n33.d">Большой чёрный шар с надписью, фигура «купюра», чёрные и золотые шары</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%A1%D0%B5%D1%82%20%D1%81%20%D0%BF%D0%BE%D0%B6%D0%B5%D0%BB%D0%B0%D0%BD%D0%B8%D0%B5%D0%BC%20%D0%B8%20%D0%BA%D1%83%D0%BF%D1%8E%D1%80%D0%BE%D0%B9." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n33" data-i18n="btn.more">Подробнее</button>
+</div></div></article>
+<article id="card-n57" class="card card-photo rv" data-card="n57" data-occ="birthday" data-age="3 4" data-gal="set-krasnyy-zoloto">
+<div class="card-media">
+<img src="assets/photos/set-krasnyy-zoloto-720.webp" srcset="assets/photos/set-krasnyy-zoloto-720.webp 720w, assets/photos/set-krasnyy-zoloto.webp 1200w" sizes="(min-width:1180px) 23vw, (min-width:760px) 31vw, 48vw" width="720" height="960" loading="lazy" decoding="async" alt="Большой шар с именем и сердца" data-i18n-attr="alt:n57.t">
+</div><div class="card-body">
+<span class="lbl lbl-photo" data-i18n="lbl.photo">Фото заказа</span>
+<h3 class="card-title"><button type="button" class="card-open" data-open="n57" data-i18n="n57.t">Большой шар с именем и сердца</button></h3>
+<p class="card-comp" data-i18n="n57.d">Большой шар с надписью, красные и золотистые связки с сердцами, шары под потолок</p>
+<div class="card-act">
+<a class="btn btn-o" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%9F%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D0%B6%D0%B8%D1%82%D0%B5%20%D1%86%D0%B5%D0%BD%D1%83%3A%20%D0%91%D0%BE%D0%BB%D1%8C%D1%88%D0%BE%D0%B9%20%D1%88%D0%B0%D1%80%20%D1%81%20%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BC%20%D0%B8%20%D1%81%D0%B5%D1%80%D0%B4%D1%86%D0%B0." target="_blank" rel="noopener" data-wa="card"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span data-i18n="btn.ask">Узнать цену</span></a>
+<button type="button" class="lnk" data-open="n57" data-i18n="btn.more">Подробнее</button>
 </div></div></article>
 </div>
 <div class="center cat-more"><button type="button" class="btn btn-y btn-l" id="cat-more" hidden><span data-i18n="cat.more">Показать ещё</span></button></div>
@@ -552,7 +1060,7 @@
 <div>
 <p class="kicker" data-i18n="works.kicker">РАБОТЫ</p>
 <h2 data-i18n="works.h2">Выполненные заказы Fun Fun Balloons</h2>
-<p class="lead" data-i18n="works.lead">Фотографии выполненных заказов из Instagram магазина.</p>
+<p class="lead" data-i18n="works.lead">Фотографии выполненных заказов магазина.</p>
 </div>
 <div class="arrows" data-for="works-rail">
 <button type="button" class="arr arr-p" data-i18n-attr="aria-label:works.prev" aria-label="Предыдущие фото"><svg width="22" height="22" aria-hidden="true"><use href="#ic-ar"/></svg></button>
@@ -561,11 +1069,14 @@
 </div>
 </div>
 <ul class="rail rail-works" id="works-rail" tabindex="0">
-<li><button type="button" class="work" data-open="b33"><img src="assets/photos/set-dofamin-720.webp" width="720" height="960" loading="lazy" decoding="async" alt="Оранжевые, жёлтые и красные шары под потолком на фигурных лентах, фигура в виде куска пиццы" data-i18n-attr="alt:b33.alt"></button></li>
-<li><button type="button" class="work" data-open="b35"><img src="assets/photos/set-foto-imeninnika-720.webp" width="720" height="778" loading="lazy" decoding="async" alt="Большой белый шар с фотографией именинника и надписью Happy Birthday, рядом связка разноцветных шаров" data-i18n-attr="alt:b35.alt"></button></li>
-<li><button type="button" class="work" data-open="b39"><img src="assets/photos/set-mashinka-720.webp" width="720" height="797" loading="lazy" decoding="async" alt="Фигура в виде красной гоночной машины и связка латексных шаров" data-i18n-attr="alt:b39.alt"></button></li>
-<li><button type="button" class="work" data-open="x40"><img src="assets/photos/korobka-fontany-720.webp" width="720" height="960" loading="lazy" decoding="async" alt="Открытая коробка-сюрприз с надписью «С Днём рождения», над ней шары под потолком, рядом фонтан из шаров" data-i18n-attr="alt:x40.alt"></button></li>
-<li><button type="button" class="work" data-open="b41"><img src="assets/photos/set-supergeroy-720.webp" width="720" height="797" loading="lazy" decoding="async" alt="Фигура супергероя, красные шары в горошек и голубые шары" data-i18n-attr="alt:b41.alt"></button></li>
+<li><button type="button" class="work" data-work="rabota-taksa-4"><img src="assets/photos/rabota-taksa-4-720.webp" width="720" height="960" loading="lazy" decoding="async" alt="Такса, голубая цифра 4 и яркие шары под потолок" data-i18n-attr="alt:n60.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-zveryata"><img src="assets/photos/rabota-zveryata-720.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Фигуры зверят в колпаках, шары под потолок и на пол" data-i18n-attr="alt:n62.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-bant"><img src="assets/photos/rabota-bant-720.webp" width="720" height="960" loading="lazy" decoding="async" alt="Розовый бант с надписью и шары под потолок" data-i18n-attr="alt:n40.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-medved"><img src="assets/photos/rabota-medved-720.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Медведь в тельняшке и связка латексных шаров" data-i18n-attr="alt:n58.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-zvezda"><img src="assets/photos/rabota-zvezda-720.webp" width="720" height="960" loading="lazy" decoding="async" alt="Серебряная звезда с надписью и тёмно-зелёные шары" data-i18n-attr="alt:n48.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-tortik"><img src="assets/photos/rabota-tortik-720.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Мишка с пирожным и связка розовых и белых шаров" data-i18n-attr="alt:n68.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-bant-imya"><img src="assets/photos/rabota-bant-imya-720.webp" width="720" height="1280" loading="lazy" decoding="async" alt="Розовый бант, большой шар с именем и шары под потолок" data-i18n-attr="alt:n69.t"></button></li>
+<li><button type="button" class="work" data-work="rabota-korobka-sinyaya"><img src="assets/photos/rabota-korobka-sinyaya-720.webp" width="720" height="892" loading="lazy" decoding="async" alt="Синяя коробка с надписью, цифра 5 и шары под потолок" data-i18n-attr="alt:n28.t"></button></li>
 </ul>
 <div class="wrap center">
 <a class="btn btn-w btn-l" href="https://www.instagram.com/funfun.balloons/" target="_blank" rel="noopener"><svg class="ic" width="22" height="22" aria-hidden="true"><use href="#ic-ig"/></svg><span data-i18n="works.more">Больше работ в Instagram</span></a>
@@ -625,6 +1136,12 @@
 <li class="prow prow-box" data-item="box_40" data-price="5500" data-from="0" data-max="1" data-thumb="box-fiolet" data-size="40x40"><img class="pth pth-box" src="assets/price/box-fiolet.webp" width="64" height="76" loading="lazy" decoding="async" alt="Коробка-сюрприз с бантом и надписью" data-i18n-attr="alt:box.thumb"><span class="pname"><b>40x40</b><small data-i18n="box.s40">Любое оформление и надпись по вашему желанию.</small></span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>5 500 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Коробка-сюрприз 40x40"><span aria-hidden="true">+</span></button></li>
 <li class="prow prow-box" data-item="box_60" data-price="7500" data-from="0" data-max="1" data-thumb="box-sin" data-size="60x60"><img class="pth pth-box" src="assets/price/box-sin.webp" width="64" height="76" loading="lazy" decoding="async" alt="Коробка-сюрприз с бантом и надписью" data-i18n-attr="alt:box.thumb"><span class="pname"><b>60x60</b><small data-i18n="box.s60">Любое оформление и надпись по вашему желанию, имеются цвета коробок на выбор.</small></span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>7 500 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Коробка-сюрприз 60x60"><span aria-hidden="true">+</span></button></li>
 <li class="prow prow-box" data-item="box_70" data-price="9500" data-from="0" data-max="1" data-thumb="box-roz" data-size="70x70"><img class="pth pth-box" src="assets/price/box-roz.webp" width="64" height="76" loading="lazy" decoding="async" alt="Коробка-сюрприз с бантом и надписью" data-i18n-attr="alt:box.thumb"><span class="pname"><b>70x70</b><small data-i18n="box.s70">Любое оформление и надпись по вашему желанию, имеются все виды цветов.</small></span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>9 500 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Коробка-сюрприз 70x70"><span aria-hidden="true">+</span></button></li>
+</ul></div>
+<div class="pgroup rv"><h3 class="pgroup-h"><button type="button" class="pgroup-b" aria-expanded="false"><span data-i18n="price.g8">Дополнения</span><i aria-hidden="true"></i></button></h3><ul class="plist">
+<li class="prow" data-item="popper" data-price="1300" data-from="0" data-max="20" data-thumb="hlopushka"><img class="pth" src="assets/price/hlopushka.webp" width="64" height="64" loading="lazy" decoding="async" alt="Хлопушка" data-i18n-attr="alt:js.item.popper"><span class="pname" data-i18n="js.item.popper">Хлопушка</span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>1 300 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Хлопушка"><span aria-hidden="true">+</span></button></li>
+<li class="prow" data-item="candle" data-price="500" data-from="0" data-max="10" data-thumb="svecha"><img class="pth" src="assets/price/svecha.webp" width="64" height="64" loading="lazy" decoding="async" alt="Свеча-цифра" data-i18n-attr="alt:js.item.candle"><span class="pname" data-i18n="js.item.candle">Свеча-цифра</span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>500 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Свеча-цифра"><span aria-hidden="true">+</span></button></li>
+<li class="prow" data-item="banner" data-price="2500" data-from="0" data-max="5" data-thumb="nadpis"><img class="pth" src="assets/price/nadpis.webp" width="64" height="64" loading="lazy" decoding="async" alt="Надпись на стену" data-i18n-attr="alt:js.item.banner"><span class="pname" data-i18n="js.item.banner">Надпись на стену</span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>2 500 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Надпись на стену"><span aria-hidden="true">+</span></button></li>
+<li class="prow" data-item="banner_p" data-price="3000" data-from="0" data-max="5" data-thumb="nadpis-pinterest"><img class="pth" src="assets/price/nadpis-pinterest.webp" width="64" height="64" loading="lazy" decoding="async" alt="Надпись «Пинтерест» на стену" data-i18n-attr="alt:js.item.banner_p"><span class="pname" data-i18n="js.item.banner_p">Надпись «Пинтерест» на стену</span><span class="pin" data-pin hidden></span><span class="pprice" data-pp>3 000 ₸</span><button type="button" class="padd" data-add aria-label="Добавить в расчёт: Надпись «Пинтерест» на стену"><span aria-hidden="true">+</span></button></li>
 </ul></div>
 <div class="pgroup pgroup-gar rv"><h3 class="pgroup-h"><button type="button" class="pgroup-b" aria-expanded="false"><span data-i18n="price.g7">Гирлянда из фотографий</span><i aria-hidden="true"></i></button></h3><div class="prow prow-gar" data-item="garland" data-price="500" data-from="0" data-max="15"><span class="pname" data-i18n="price.garland">500 ₸ за фото</span><span class="pin" data-pin hidden></span><span class="gar-opts"><button type="button" class="chip" data-garland="7" aria-pressed="false">7 фото - 3 500 ₸</button><button type="button" class="chip" data-garland="9" aria-pressed="false">9 фото - 4 500 ₸</button><button type="button" class="chip" data-garland="15" aria-pressed="false">15 фото - 7 500 ₸</button></span></div></div>
 </div>
@@ -797,6 +1314,8 @@
 <a href="#vypiska" data-i18n="js.occ.vypiska">Выписка</a>
 <a href="#den-rozhdeniya" data-i18n="js.occ.birthday">День рождения</a>
 <a href="#gender-pati" data-i18n="js.occ.gender">Гендер пати</a>
+<a href="#akcii" data-i18n="js.cat.h.akcii">Сеты по акции</a>
+<a href="#dopolneniya" data-i18n="js.cat.h.dop">Дополнения к заказу</a>
 <a href="#hen-party" data-i18n="cat.occ.hen">Hen party (девичник)</a>
 <a href="#korobka-syurpriz" data-i18n="js.occ.box">Коробка-сюрприз</a>
 </nav>
@@ -818,18 +1337,36 @@
 <a class="bar-ig" href="https://www.instagram.com/funfun.balloons/" target="_blank" rel="noopener" data-i18n-attr="aria-label:bar.ig" aria-label="Instagram"><svg width="24" height="24" aria-hidden="true"><use href="#ic-ig"/></svg></a>
 </nav>
 
-<dialog class="dlg" id="dlg">
+<dialog class="dlg" id="dlg" aria-labelledby="dlg-h">
 <button type="button" class="dlg-x" id="dlg-x" data-i18n-attr="aria-label:dlg.close" aria-label="Закрыть"><span aria-hidden="true">×</span></button>
 <div class="dlg-in">
-<img id="dlg-img" alt="">
-<div class="dlg-t">
+<div class="dlg-g">
+<div class="dlg-ph"><img id="dlg-img" alt="">
+<button type="button" class="arr dlg-p" id="dlg-prev" data-i18n-attr="aria-label:dlg.prev" aria-label="Предыдущее фото"><svg width="22" height="22" aria-hidden="true"><use href="#ic-ar"/></svg></button>
+<button type="button" class="arr dlg-n" id="dlg-next" data-i18n-attr="aria-label:dlg.next" aria-label="Следующее фото"><svg width="22" height="22" aria-hidden="true"><use href="#ic-ar"/></svg></button></div>
+<div class="dlg-th" id="dlg-th"></div>
+</div>
+<div class="dlg-t" id="dlg-t">
 <span class="lbl" id="dlg-lbl"></span>
 <h3 id="dlg-h"></h3>
-<p id="dlg-p"></p>
 <p class="dlg-price" id="dlg-price"></p>
-<a class="btn btn-o btn-l" id="dlg-a" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D1%8B." target="_blank" rel="noopener"><svg class="ic" width="20" height="20" aria-hidden="true"><use href="#ic-wa"/></svg><span id="dlg-a-t"></span></a>
+<p class="dlg-gift" id="dlg-gift" data-i18n="dlg.gift">Надпись и транспортировочный пакет - в подарок</p>
+<h4 id="dlg-sh"></h4>
+<ul class="dlg-sost" id="dlg-p"></ul>
+<button type="button" class="lnk" id="dlg-edit" data-i18n="btn.edit">Изменить состав</button>
+<div class="dlg-q" id="dlg-q"><span data-i18n="dlg.qty">Количество</span><span class="stepper" data-dq><button type="button" data-d="-1"><span aria-hidden="true">-</span></button><b></b><button type="button" data-d="1"><span aria-hidden="true">+</span></button></span></div>
+<h4 data-i18n="dlg.add.h">Дополнить заказ</h4>
+<ul class="dlg-add" id="dlg-add"></ul>
+<ul class="dlg-c"><li data-i18n="dlg.c1">Сборка день в день, гарантия на шары 3 дня</li><li data-i18n="dlg.c2">Доставка по Алматы или самовывоз: проспект Райымбека, 255</li><li data-i18n="dlg.c3">Оплата переводом, Kaspi Red и Kaspi рассрочка</li></ul>
+<div class="dlg-foot"><p class="dlg-sum" id="dlg-sum" aria-live="polite"><span></span><b></b></p>
+<a class="btn btn-o btn-l" id="dlg-a" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D1%8B." target="_blank" rel="noopener"><svg class="ic" width="20" height="20" aria-hidden="true"><use href="#ic-wa"/></svg><span id="dlg-a-t"></span></a></div>
 </div>
 </div>
+</dialog>
+
+<dialog class="dlg dlg-photo" id="photo" aria-labelledby="photo-t">
+<button type="button" class="dlg-x" data-i18n-attr="aria-label:dlg.close" aria-label="Закрыть"><span aria-hidden="true">×</span></button>
+<img id="photo-img" alt=""><p id="photo-t"></p>
 </dialog>
 
 <script src="assets/vendor/gsap.min.js" defer></script>
@@ -846,6 +1383,6 @@
 </div>
 <div class="kit-ft"><button type="button" class="btn btn-k kit-done" data-pick-close><span class="kit-m" data-i18n="kit.apply">Перенести в расчёт</span><span class="kit-d" data-i18n="pick.done">Готово</span></button><a class="btn btn-o kit-wa" href="https://wa.me/77472348580?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D1%88%D0%B0%D1%80%D1%8B." target="_blank" rel="noopener" data-wa="calc"><svg class="ic" width="18" height="18" aria-hidden="true"><use href="#ic-wa"/></svg><span>WhatsApp</span></a></div>
 </dialog>
-<script src="script.js?v=20261223-1" defer></script>
+<script src="script.js?v=20261223-3" defer></script>
 </body>
 </html>
